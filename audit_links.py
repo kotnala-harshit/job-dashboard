@@ -81,7 +81,11 @@ def main():
     data = json.loads(Path("data.json").read_text())
     path = Path("job_link_audit.json")
     report = json.loads(path.read_text()) if path.exists() else {"urls": {}}
-    urls = sorted({j["url"] for j in data["jobs"]})
+    # A collector can emit an incomplete record while still returning useful
+    # jobs. Keep it visible for the quality pass, but do not let None break the
+    # link-audit queue.
+    malformed_jobs = sum(not isinstance(job.get("url"), str) or not job["url"].strip() for job in data["jobs"])
+    urls = sorted({job["url"].strip() for job in data["jobs"] if isinstance(job.get("url"), str) and job["url"].strip()})
     now = datetime.now(timezone.utc)
     due = []
     for url in urls:
@@ -108,7 +112,7 @@ def main():
             if n % 100 == 0:
                 path.write_text(json.dumps(report, indent=2))
                 print(f"Checked {n}/{len(due)} URLs", flush=True)
-    report.update(completed_at=datetime.now(timezone.utc).isoformat(), checked_urls=sum(u in report["urls"] for u in urls), status_counts=dict(Counter(report["urls"].get(u, {}).get("status", "unverified") for u in urls)))
+    report.update(completed_at=datetime.now(timezone.utc).isoformat(), checked_urls=sum(u in report["urls"] for u in urls), malformed_jobs=malformed_jobs, status_counts=dict(Counter(report["urls"].get(u, {}).get("status", "unverified") for u in urls)))
     path.write_text(json.dumps(report, indent=2))
     if args.apply:
         from job_quality import apply_quality

@@ -18,6 +18,7 @@ assert classify_response(403, '', j['url'], j['url'])['status'] == 'blocked'
 assert classify_response(200, '<title>Just a moment</title>', j['url'], j['url'])['status'] == 'blocked'
 assert classify_response(200, '<p>Browse jobs</p>', j['url'], 'https://example.com/jobs')['status'] == 'unverified'
 assert check_url('mailto:recruit@example.com')['status'] == 'unverified'
+assert sorted({job['url'].strip() for job in [{'url': ' https://example.com/job/1 '}, {'url': None}, {'url': ''}] if isinstance(job.get('url'), str) and job['url'].strip()}) == ['https://example.com/job/1']
 now = datetime.now(timezone.utc)
 for status, failures, age, expected in [('blocked',2,0,1),('error',2,0,1),('unreachable',1,0,1),('unreachable',2,0,0),('unreachable',2,25,1)]:
     data={'jobs':[deepcopy(j)],'graduate_early_careers':{'jobs':[deepcopy(j)]}}
