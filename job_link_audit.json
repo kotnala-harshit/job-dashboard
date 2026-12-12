@@ -129,11 +129,11 @@
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8079612": {
-      "http_status": 202,
-      "final_url": "https://careers.toasttab.com/jobs?gh_jid=8079612",
-      "status": "unverified",
-      "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.109360+00:00",
+      "http_status": 200,
+      "final_url": "https://careers.toasttab.com/jobs/principal-software-engineer-dublin-county-dublin-ireland-f08bda2c-8adf-41fc-89b2-f75b73122b64?gh_jid=8079612",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:09.347568+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8081766": {
@@ -141,7 +141,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8081766",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.109762+00:00",
+      "checked_at": "2026-12-12T09:13:09.348012+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8038744": {
@@ -261,7 +261,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8190711",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.110491+00:00",
+      "checked_at": "2026-12-12T09:13:09.351748+00:00",
       "failure_checks": 0
     },
     "https://www.pinterestcareers.com/jobs/?gh_jid=8139631": {
@@ -277,7 +277,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8210638",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.110722+00:00",
+      "checked_at": "2026-12-12T09:13:09.351986+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8201856": {
@@ -461,7 +461,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8233456",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.112634+00:00",
+      "checked_at": "2026-12-12T09:13:09.352230+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8242560": {
@@ -485,7 +485,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8243136",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.114113+00:00",
+      "checked_at": "2026-12-12T09:13:09.352475+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8249586": {
@@ -5705,7 +5705,7 @@
       "final_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134827&source=WEB_Search_NA",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.455337+00:00",
+      "checked_at": "2026-12-12T09:13:10.486503+00:00",
       "failure_checks": 0
     },
     "https://careers.ek.co/jobs/8251943-head-of-noc": {
@@ -8585,8 +8585,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/52306/Lead-AI-Developer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.275577+00:00",
-      "failure_checks": 114
+      "checked_at": "2026-12-12T09:13:10.583539+00:00",
+      "failure_checks": 116
     },
     "https://jobs.smartrecruiters.com/AbbVie/3743990015857466-ehs-lead": {
       "http_status": 200,
@@ -8609,8 +8609,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/52388/Lead-AI-Developer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.312222+00:00",
-      "failure_checks": 114
+      "checked_at": "2026-12-12T09:13:10.609937+00:00",
+      "failure_checks": 116
     },
     "https://careers.astellas.com/job/Co_-Kerry-Student/1433849700/": {
       "http_status": 200,
@@ -9241,8 +9241,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/52284/Principal-AI-Developer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.396113+00:00",
-      "failure_checks": 114
+      "checked_at": "2026-12-12T09:13:10.712588+00:00",
+      "failure_checks": 116
     },
     "https://jobs.smartrecruiters.com/Version1/744000149001399-data-engineer": {
       "http_status": 200,
@@ -9297,8 +9297,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/52406/Principal-AI-Developer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.435289+00:00",
-      "failure_checks": 52
+      "checked_at": "2026-12-12T09:13:10.714484+00:00",
+      "failure_checks": 54
     },
     "https://jobs.smartrecruiters.com/AbbVie/3743990015791106-qc-lab-analyst": {
       "http_status": 200,
@@ -9401,8 +9401,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/53177/Principal-AI-Developer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.472987+00:00",
-      "failure_checks": 108
+      "checked_at": "2026-12-12T09:13:10.717704+00:00",
+      "failure_checks": 110
     },
     "https://www.amcsgroup.com/careers/head-of-user-experience-212892/": {
       "http_status": 200,
@@ -10847,7 +10847,7 @@
     "https://www.mckinsey.com/careers/search-jobs/jobs/associate-15178": {
       "status": "error",
       "reason": "ReadTimeout",
-      "checked_at": "2026-12-11T20:01:44.590645+00:00",
+      "checked_at": "2026-12-12T09:13:10.753977+00:00",
       "failure_checks": 0
     },
     "https://jobs.smartrecruiters.com/AbbVie/3743990015009326-biologics-technician": {
@@ -11815,8 +11815,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/50382/Senior-Site-Reliability-Engineer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.762795+00:00",
-      "failure_checks": 114
+      "checked_at": "2026-12-12T09:13:10.910449+00:00",
+      "failure_checks": 116
     },
     "https://careers.opentext.com/us/en/job/53517/Principal-Cloud-Systems-Engineer": {
       "http_status": 410,
@@ -13477,7 +13477,7 @@
     "https://www.mckinsey.com/careers/search-jobs/jobs/businessanalyst-15136": {
       "status": "error",
       "reason": "ReadTimeout",
-      "checked_at": "2026-12-11T20:01:44.630779+00:00",
+      "checked_at": "2026-12-12T09:13:10.879943+00:00",
       "failure_checks": 0
     },
     "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/2682": {
@@ -13491,7 +13491,7 @@
     "https://www.mckinsey.com/careers/search-jobs/jobs/juniorassociate-20159": {
       "status": "error",
       "reason": "ReadTimeout",
-      "checked_at": "2026-12-11T20:01:44.646695+00:00",
+      "checked_at": "2026-12-12T09:13:10.909965+00:00",
       "failure_checks": 0
     },
     "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/2687": {
@@ -15035,8 +15035,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/51502/Sr-Cloud-Applications-Engineer-SRE-Cork",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.908702+00:00",
-      "failure_checks": 114
+      "checked_at": "2026-12-12T09:13:10.978865+00:00",
+      "failure_checks": 116
     },
     "https://fa-etol-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20241102/": {
       "http_status": 200,
@@ -15755,7 +15755,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/PK-PD-Operations-Manager_R-112217-1",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T21:04:46.149124+00:00",
+      "checked_at": "2026-12-12T09:13:02.639944+00:00",
       "failure_checks": 0
     },
     "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210766987": {
@@ -16385,7 +16385,7 @@
     "https://www.mckinsey.com/careers/search-jobs/jobs/businessanalystintern-15275": {
       "status": "error",
       "reason": "ReadTimeout",
-      "checked_at": "2026-12-11T20:01:44.667802+00:00",
+      "checked_at": "2026-12-12T09:13:10.926621+00:00",
       "failure_checks": 0
     },
     "https://careers.tirlan.com/tirlan/job/Kilkenny-Finance-Associate-R95-DXR1/1366167455/": {
@@ -17581,11 +17581,11 @@
       "failure_checks": 0
     },
     "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/Technical-Support-Engineer_R026021-1": {
-      "http_status": 200,
+      "http_status": 429,
       "final_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/Technical-Support-Engineer_R026021-1",
-      "status": "reachable",
-      "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T08:55:06.446753+00:00",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:02.653682+00:00",
       "failure_checks": 0
     },
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/Ireland-Limerick/RF-Applications-Engineer_R266195": {
@@ -17937,7 +17937,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Kinsale/Associate-Director---Finance_R-111884-2",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T21:04:47.090712+00:00",
+      "checked_at": "2026-12-12T09:13:02.753942+00:00",
       "failure_checks": 0
     },
     "https://analogdevices.wd1.myworkdayjobs.com/External/job/Ireland-Limerick/FY27-Intern-Opportunities_R265819": {
@@ -18767,7 +18767,7 @@
     "https://www.mckinsey.com/careers/search-jobs/jobs/specialist-communications-110429": {
       "status": "error",
       "reason": "ReadTimeout",
-      "checked_at": "2026-12-11T20:01:44.689333+00:00",
+      "checked_at": "2026-12-12T09:13:10.981449+00:00",
       "failure_checks": 0
     },
     "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/DUBLIN/Credit---Collections-Specialist_R52078": {
@@ -23245,7 +23245,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Associate--Senior-Associate--Global-HR-Solutions_R-112800-2",
       "status": "blocked",
       "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:47.925006+00:00",
+      "checked_at": "2026-12-12T09:13:03.863296+00:00",
       "failure_checks": 0
     },
     "https://careers.esb.ie/job/Dublin-Professional-Electrical-Engineer%2C-Projects-&-Overhauls-D/1373365857/": {
@@ -24579,7 +24579,7 @@
     "https://www.mckinsey.com/careers/search-jobs/jobs/seniorfellow-scientificaiclinicalbiostatistician-110969": {
       "status": "error",
       "reason": "ReadTimeout",
-      "checked_at": "2026-12-11T20:01:44.767412+00:00",
+      "checked_at": "2026-12-12T09:13:11.124738+00:00",
       "failure_checks": 0
     },
     "https://jobs.aib.ie/aib/job/Dublin-General-Insurance-Sales-Delivery-Specialist%2C-Dublin-IE/1373335257/": {
@@ -26811,7 +26811,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Sr-Director----ExploR-D-Regulatory-Writing-and-Capabilities_R-112778-1",
       "status": "blocked",
       "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:48.073640+00:00",
+      "checked_at": "2026-12-12T09:13:04.230965+00:00",
       "failure_checks": 0
     },
     "https://workday.wd5.myworkdayjobs.com/Workday/job/Ireland-Dublin/Senior-Software-Engineer---Agentic-AI---API-Platform_JR-0108078": {
@@ -28147,7 +28147,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/IE-Global-Business-Solutions---Cork/Sr-Analyst---Manager---Automation-Engineer_R-112418-2",
       "status": "blocked",
       "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:48.141710+00:00",
+      "checked_at": "2026-12-12T09:13:04.426155+00:00",
       "failure_checks": 0
     },
     "https://www.careers.zurich.com/job/Wexford-Entry-Level-Personal-Lines-Agent-Hybrid-%2812-Month-Fixed-Term%29-Wexford/1348988457/": {
@@ -28219,7 +28219,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Sr-Scientist-Principal-Scientist---GRA-CMCD--Drug-Delivery-Device_R-112438-1",
       "status": "blocked",
       "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:48.147042+00:00",
+      "checked_at": "2026-12-12T09:13:04.470413+00:00",
       "failure_checks": 0
     },
     "https://www.google.com/about/careers/applications/jobs/results/120889071756026566-product-excellence-manager-youtube-ads": {
@@ -29137,7 +29137,7 @@
     "https://www.mckinsey.com/careers/search-jobs/jobs/communicationsspecialist-socialhealthcarepublicentities-109567": {
       "status": "error",
       "reason": "ReadTimeout",
-      "checked_at": "2026-12-11T20:01:44.782913+00:00",
+      "checked_at": "2026-12-12T09:13:11.134158+00:00",
       "failure_checks": 0
     },
     "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Demo-Engineer---Informatica-Demo-Engineering_JR359556": {
@@ -34887,8 +34887,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/53782/Lead-Site-Reliability-Engineer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-02T08:18:37.967594+00:00",
-      "failure_checks": 40
+      "checked_at": "2026-12-12T09:13:10.860547+00:00",
+      "failure_checks": 42
     },
     "https://ie.linkedin.com/jobs/view/hr-business-partner-2-at-linkedin-4469234659?position=46&pageNum=0&refId=zMxPAAats%2FkVRbenogRDLg%3D%3D&trackingId=5xHtzrLhQf97W5hX%2BSHYZQ%3D%3D": {
       "http_status": 200,
@@ -36315,8 +36315,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/52162/Sr-Site-Reliability-Administrator",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.855732+00:00",
-      "failure_checks": 48
+      "checked_at": "2026-12-12T09:13:10.924812+00:00",
+      "failure_checks": 50
     },
     "https://arthurcox.pinpointhq.com/en/postings/66272af3-eba3-42c5-946e-dafd274e4a1c": {
       "http_status": 200,
@@ -44221,7 +44221,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8264379",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.115054+00:00",
+      "checked_at": "2026-12-12T09:13:09.353439+00:00",
       "failure_checks": 0
     },
     "https://careers.sig.com/dublin/jobs/11593": {
@@ -44961,11 +44961,11 @@
       "failure_checks": 0
     },
     "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Analyst-Sr-Analyst---Global-HR-Solutions---Technology-Pod_R-113116-1": {
-      "http_status": 429,
+      "http_status": 200,
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Analyst-Sr-Analyst---Global-HR-Solutions---Technology-Pod_R-113116-1",
-      "status": "blocked",
-      "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:48.015711+00:00",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:04.224829+00:00",
       "failure_checks": 0
     },
     "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Exchange-Traded-Funds--ETFs--Services--Associate-2_R-797612": {
@@ -45101,7 +45101,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Analyst-Sr-Analyst---Global-HR-Solutions---Compliance---AI-Governance_R-113115-1",
       "status": "blocked",
       "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:48.172597+00:00",
+      "checked_at": "2026-12-12T09:13:04.555474+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/global-client-director-german-speaking-linkedin-talent-solutions-at-linkedin-4450709091?position=3&pageNum=0&refId=u%2BAbpNwwn1zK0vFzn8z0nA%3D%3D&trackingId=aTvRrtqzUF%2F%2FZ0%2BTCO4zeg%3D%3D": {
@@ -46629,7 +46629,7 @@
       "final_url": "https://www.accenture.com/ie-en/careers/jobdetails?id=R00361939_en&title=Senior+Sales+Rep%2C+Named+Accounts+-+AI%2FSaaS+%28CL10%29",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-09T05:33:04.043896+00:00",
+      "checked_at": "2026-12-12T09:13:01.833460+00:00",
       "failure_checks": 0
     },
     "https://www.accenture.com/ie-en/careers/jobdetails?id=R00362469_en&title=Identity+Specialist": {
@@ -66281,7 +66281,7 @@
       "final_url": "https://www.accenture.com/ie-en/careers/jobdetails?id=R00352661_en&title=Ad+Sales+Account+Manager+%28AI%2FSaas%29+-+Dutch+speaking+%28CL10%29",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T08:53:08.755719+00:00",
+      "checked_at": "2026-12-12T09:13:01.831766+00:00",
       "failure_checks": 0
     },
     "https://jobs.smartrecruiters.com/Version1/744000155770889-service-delivery-manager": {
@@ -68609,7 +68609,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8245420",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.114407+00:00",
+      "checked_at": "2026-12-12T09:13:09.352728+00:00",
       "failure_checks": 0
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137222&source=WEB_Search_NA": {
@@ -69181,11 +69181,11 @@
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8068781": {
-      "http_status": 202,
-      "final_url": "https://careers.toasttab.com/jobs?gh_jid=8068781",
-      "status": "unverified",
-      "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.108898+00:00",
+      "http_status": 200,
+      "final_url": "https://careers.toasttab.com/jobs/staff-software-engineer-data-platform-dublin-county-dublin-ireland?gh_jid=8068781",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:09.347119+00:00",
       "failure_checks": 0
     },
     "https://apply.workable.com/j/F552A10325": {
@@ -70121,7 +70121,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8258222",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.114824+00:00",
+      "checked_at": "2026-12-12T09:13:09.353145+00:00",
       "failure_checks": 0
     },
     "https://career5.successfactors.eu/careers?company=kerryluxemP&career_ns=job_application&career_job_req_id=66220&jobPipeline=PhenomCareerSite": {
@@ -86157,7 +86157,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Associate-Director---Global-HR-Solutions_R-113817-2",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T21:04:47.508569+00:00",
+      "checked_at": "2026-12-12T09:13:03.234873+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/sales-development-representative-german-at-linkedin-4480907532?position=27&pageNum=0&refId=%2FoVQMhY4lZdyQVHh6QDBKg%3D%3D&trackingId=h3l86x7EIaCyIoUElQT%2BQA%3D%3D": {
@@ -86517,7 +86517,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Remote/Associate---Senior--Sr--Associate---Principal-Associate---Medicines-Quality-Organisation--MQO-----12-Monate-befristet---Elternzeitvertretung-_R-113531-2",
       "status": "blocked",
       "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-11-17T04:08:34.058316+00:00",
+      "checked_at": "2026-12-12T09:13:05.275689+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/senior-account-executive-portfolio-nordics-11-month-fixed-term-contract-linkedin-marketing-solutions-at-linkedin-4471284519?position=28&pageNum=0&refId=%2FoVQMhY4lZdyQVHh6QDBKg%3D%3D&trackingId=GyHu%2BWtwAjyjpz55Lf85lw%3D%3D": {
@@ -89085,7 +89085,7 @@
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Global-Patient-Safety-Pharmacoepidemiologist_R-112223",
       "status": "blocked",
       "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:47.926800+00:00",
+      "checked_at": "2026-12-12T09:13:03.886229+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/senior-account-executive-german-sales-solutions-at-linkedin-4441958021?position=4&pageNum=0&refId=nJldvGwFGTM7%2BiwD6Rknqw%3D%3D&trackingId=o4EDqNhvzUe4f1vXCkZ5bg%3D%3D": {
@@ -93845,7 +93845,7 @@
       "final_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138188&source=WEB_Search_NA",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.461301+00:00",
+      "checked_at": "2026-12-12T09:13:10.520840+00:00",
       "failure_checks": 0
     },
     "https://apply.careers.microsoft.com/careers/job/1970393557041034": {
@@ -95789,7 +95789,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8302827",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.115645+00:00",
+      "checked_at": "2026-12-12T09:13:09.354044+00:00",
       "failure_checks": 0
     },
     "https://careers.sig.com/dublin/jobs/11707": {
@@ -99827,7 +99827,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8267171",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.115247+00:00",
+      "checked_at": "2026-12-12T09:13:09.353650+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8333416": {
@@ -99835,7 +99835,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8333416",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.115979+00:00",
+      "checked_at": "2026-12-12T09:13:09.354485+00:00",
       "failure_checks": 0
     },
     "https://jobs.smartrecruiters.com/AbbVie/3743990016486996-copy-of-strategic-sourcer": {
@@ -100331,8 +100331,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54120/Lead-Privacy-Analyst",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.383369+00:00",
-      "failure_checks": 68
+      "checked_at": "2026-12-12T09:13:10.674291+00:00",
+      "failure_checks": 70
     },
     "https://www.bnpparibas.ie/en/jobs/property-management-director/": {
       "http_status": 200,
@@ -102395,7 +102395,7 @@
       "final_url": "https://jobs.smartrecruiters.com/AbbVie/3743990016516396-programme-manager-lead",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T08:54:19.066707+00:00",
+      "checked_at": "2026-12-12T09:13:02.205684+00:00",
       "failure_checks": 0
     },
     "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Dublin/Warehouse-Manager_J2468032": {
@@ -106987,7 +106987,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8248798",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.114627+00:00",
+      "checked_at": "2026-12-12T09:13:09.352936+00:00",
       "failure_checks": 0
     },
     "https://apply.workable.com/j/B5F03D6BD8": {
@@ -108235,8 +108235,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54242/Principal-AI-Developer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.474135+00:00",
-      "failure_checks": 62
+      "checked_at": "2026-12-12T09:13:10.722715+00:00",
+      "failure_checks": 64
     },
     "https://jobs.ashbyhq.com/snowflake/60509859-77b4-4b35-b464-4c7a5590ca59": {
       "http_status": 200,
@@ -108899,8 +108899,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/53998/Sr-Manager-AI-Development-R-D",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.608303+00:00",
-      "failure_checks": 60
+      "checked_at": "2026-12-12T09:13:10.816325+00:00",
+      "failure_checks": 62
     },
     "https://apply.careers.microsoft.com/careers/job/1970393557048434": {
       "http_status": 200,
@@ -110521,7 +110521,7 @@
       "final_url": "https://apply.careers.microsoft.com/careers/job/1970393557040484",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T08:53:53.564473+00:00",
+      "checked_at": "2026-12-12T09:13:01.839076+00:00",
       "failure_checks": 0
     },
     "https://careers.astellas.com/job/QC-Biochemists/1446666400/": {
@@ -110545,8 +110545,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/53499/Sr-Consultant-CCM",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.353981+00:00",
-      "failure_checks": 56
+      "checked_at": "2026-12-12T09:13:10.625705+00:00",
+      "failure_checks": 58
     },
     "https://apply.careers.microsoft.com/careers/job/1970393557052849": {
       "http_status": 200,
@@ -112873,7 +112873,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8267686",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.115462+00:00",
+      "checked_at": "2026-12-12T09:13:09.353849+00:00",
       "failure_checks": 0
     },
     "https://apply.careers.microsoft.com/careers?start=30&location=Ireland&pid=1970393557051024&sort_by=distance&filter_include_remote=1&filter_include_relocation=0#app": {
@@ -119041,7 +119041,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8318623",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.115802+00:00",
+      "checked_at": "2026-12-12T09:13:09.354259+00:00",
       "failure_checks": 0
     },
     "https://www.gasnetworks.ie/node/3586": {
@@ -119057,7 +119057,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8367009",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.116579+00:00",
+      "checked_at": "2026-12-12T09:13:09.355075+00:00",
       "failure_checks": 0
     },
     "https://stripe.com/jobs/search?gh_jid=8357049": {
@@ -119191,8 +119191,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54241/Lead-AI-Developer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.366864+00:00",
-      "failure_checks": 50
+      "checked_at": "2026-12-12T09:13:10.661303+00:00",
+      "failure_checks": 52
     },
     "https://www.metacareers.com/profile/job_details/1120059380830218": {
       "http_status": 200,
@@ -121247,8 +121247,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54305/Senior-Cloud-Applications-Engineer-Monitoring-Observability",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:45.555953+00:00",
-      "failure_checks": 48
+      "checked_at": "2026-12-12T09:13:11.120773+00:00",
+      "failure_checks": 50
     },
     "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Senior-Software-Engineer--Infrastructure_R0076891/apply": {
       "http_status": 429,
@@ -121831,7 +121831,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8359247",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.116387+00:00",
+      "checked_at": "2026-12-12T09:13:09.354870+00:00",
       "failure_checks": 0
     },
     "https://stripe.com/jobs/search?gh_jid=8319461": {
@@ -122639,7 +122639,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8358864",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.116161+00:00",
+      "checked_at": "2026-12-12T09:13:09.354681+00:00",
       "failure_checks": 0
     },
     "https://www.gasnetworks.ie/node/3591": {
@@ -122741,7 +122741,7 @@
       "final_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141934&source=WEB_Search_NA",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.488081+00:00",
+      "checked_at": "2026-12-12T09:13:10.526953+00:00",
       "failure_checks": 0
     },
     "https://jobs.johnsoncontrols.com/job/WD30284981": {
@@ -124053,7 +124053,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8382757",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.116764+00:00",
+      "checked_at": "2026-12-12T09:13:09.355280+00:00",
       "failure_checks": 0
     },
     "https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=391730&source=careers.dhl.com": {
@@ -130649,7 +130649,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8185551",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.110012+00:00",
+      "checked_at": "2026-12-12T09:13:09.350246+00:00",
       "failure_checks": 0
     },
     "https://stripe.com/jobs/search?gh_jid=8205278": {
@@ -131285,11 +131285,11 @@
       "failure_checks": 0
     },
     "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Case-Management-Medical-Review-Physician_R-115329-1": {
-      "http_status": 429,
+      "http_status": 200,
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Case-Management-Medical-Review-Physician_R-115329-1",
-      "status": "blocked",
-      "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:47.530694+00:00",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.251030+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/sales-development-representative-german-at-linkedin-4480907532?position=26&pageNum=0&refId=fjkmU4LgobLvAmZhNYsLSg%3D%3D&trackingId=S%2BY6jraL4A8%2BPn5i05BwFQ%3D%3D": {
@@ -131945,7 +131945,7 @@
       "final_url": "https://apply.careers.microsoft.com/careers/job/1970393557047086",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-11-29T01:52:29.486450+00:00",
+      "checked_at": "2026-12-12T09:13:01.839321+00:00",
       "failure_checks": 0
     },
     "https://www.biomarin.com/job/geo-operations-specialist/": {
@@ -133041,8 +133041,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54371/Assistant-Financial-Controller-24-Months-Contract-Cork",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:45.416459+00:00",
-      "failure_checks": 36
+      "checked_at": "2026-12-12T09:13:11.077958+00:00",
+      "failure_checks": 38
     },
     "https://jobs.aib.ie/aib/job/Dublin-Accounts-Payable-and-Payments-Specialist-IE/1377735857/": {
       "http_status": 200,
@@ -134449,7 +134449,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8399016",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.116941+00:00",
+      "checked_at": "2026-12-12T09:13:09.355449+00:00",
       "failure_checks": 0
     },
     "https://www.pinterestcareers.com/jobs/?gh_jid=8334144": {
@@ -136897,7 +136897,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Graduate-Project-Manager-Cities-Places-Dublin/48652",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-09T05:33:29.938619+00:00",
+      "checked_at": "2026-12-12T09:13:11.095462+00:00",
       "failure_checks": 0
     },
     "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Limerick-Ireland/Project-Manager--Client-Change_R163424-1": {
@@ -137241,7 +137241,7 @@
       "final_url": "https://apply.careers.microsoft.com/careers/job/1970393557074033",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T21:04:43.484501+00:00",
+      "checked_at": "2026-12-12T09:13:01.839544+00:00",
       "failure_checks": 0
     },
     "https://codec.pinpointhq.com/en/postings/53a429f0-e262-445d-b85b-365f8cd049db": {
@@ -138857,7 +138857,7 @@
       "final_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146276&source=WEB_Search_NA",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.492653+00:00",
+      "checked_at": "2026-12-12T09:13:10.568669+00:00",
       "failure_checks": 0
     },
     "https://www.accenture.com/ie-en/careers/jobdetails?id=R00351838_en&title=Senior+AI%2FML+Computational+Scientist+Senior+Manager": {
@@ -138937,7 +138937,7 @@
       "final_url": "https://jobs.takeda.com/job/dublin/head-ibu-inflammation-communications/1113/103574782144",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-11-27T13:18:47.689107+00:00",
+      "checked_at": "2026-12-12T09:13:02.828030+00:00",
       "failure_checks": 0
     },
     "https://jobs.takeda.com/job/dublin/head-ibu-neuroscience-communications/1113/103574782112": {
@@ -138945,7 +138945,7 @@
       "final_url": "https://jobs.takeda.com/job/dublin/head-ibu-neuroscience-communications/1113/103574782112",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-11-25T09:54:42.106468+00:00",
+      "checked_at": "2026-12-12T09:13:02.995744+00:00",
       "failure_checks": 0
     },
     "https://jobs.takeda.com/job/dublin/head-of-ibu-engagement-and-narrative/1113/103574782080": {
@@ -138953,7 +138953,7 @@
       "final_url": "https://jobs.takeda.com/job/dublin/head-of-ibu-engagement-and-narrative/1113/103574782080",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-11-24T06:00:55.090094+00:00",
+      "checked_at": "2026-12-12T09:13:02.998822+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/sales-development-representative-uki-at-linkedin-4459692465?position=20&pageNum=0&refId=eIgVT95EKdULRQFWoiArTg%3D%3D&trackingId=fqlYq4Bfq5SNtWac0DkNNw%3D%3D": {
@@ -139113,7 +139113,7 @@
       "final_url": "https://jobs.takeda.com/job/dublin/lead-ibu-employee-engagement-and-leadership-communications/1113/103574782160",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-11-30T00:28:15.335409+00:00",
+      "checked_at": "2026-12-12T09:13:04.191244+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/associate-account-director-italian-talent-solutions-gsa-at-linkedin-4492419719?position=17&pageNum=0&refId=eIgVT95EKdULRQFWoiArTg%3D%3D&trackingId=YNrXQ%2BozMISfMZsISEov2A%3D%3D": {
@@ -141785,7 +141785,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8411809",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.117330+00:00",
+      "checked_at": "2026-12-12T09:13:09.355995+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8411824": {
@@ -141793,7 +141793,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8411824",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.117492+00:00",
+      "checked_at": "2026-12-12T09:13:09.356146+00:00",
       "failure_checks": 0
     },
     "https://www.gasnetworks.ie/node/3661": {
@@ -142457,11 +142457,11 @@
       "failure_checks": 0
     },
     "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Sr-Analyst-Manager---Automation-Developer_R-115965-1": {
-      "http_status": 429,
+      "http_status": 200,
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Sr-Analyst-Manager---Automation-Developer_R-115965-1",
-      "status": "blocked",
-      "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:47.631610+00:00",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.265333+00:00",
       "failure_checks": 0
     },
     "https://careers.unitedhealthgroup.com/job/dublin/director-of-capacity-and-financial-planning/34088/103475546800": {
@@ -142589,7 +142589,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Intermediate-Sustainability-Engineer-Life-Sciences/48798",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-09T05:33:29.946546+00:00",
+      "checked_at": "2026-12-12T09:13:11.122392+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/senior-account-executive-german-sales-solutions-at-linkedin-4441958021?position=5&pageNum=0&refId=EL%2FEpHMWdjHwGdfKVeg8NQ%3D%3D&trackingId=oeXEPElD3T7I3g0Wq2AXUA%3D%3D": {
@@ -144733,8 +144733,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/53595/Principal-Client-Success-Manager-German-speaker",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-07T23:54:55.750772+00:00",
-      "failure_checks": 6
+      "checked_at": "2026-12-12T09:13:11.067678+00:00",
+      "failure_checks": 8
     },
     "https://search.jobs.barclays/job/chennai/liquidity-risk-reporting-analyst/13015/103213601728": {
       "http_status": 200,
@@ -145197,7 +145197,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8413505",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.117672+00:00",
+      "checked_at": "2026-12-12T09:13:09.356363+00:00",
       "failure_checks": 0
     },
     "https://stripe.com/jobs/search?gh_jid=8396176": {
@@ -146269,8 +146269,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54475/Sr-AI-Developer-Architecture",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T08:56:44.583740+00:00",
-      "failure_checks": 22
+      "checked_at": "2026-12-12T09:13:10.791658+00:00",
+      "failure_checks": 24
     },
     "https://baxter.wd1.myworkdayjobs.com/baxter/job/Dublin/Engineering-Lead_JR-213828-1": {
       "http_status": 200,
@@ -150515,7 +150515,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8429804",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.117867+00:00",
+      "checked_at": "2026-12-12T09:13:09.356532+00:00",
       "failure_checks": 0
     },
     "https://higher.gs.com/roles/152429": {
@@ -150577,7 +150577,7 @@
     "mailto:recruit@gasnetworks.ie?subject=Senior Design Engineer Renewable Gas E, C&amp;I - Ref No. GNI183": {
       "status": "unverified",
       "reason": "Email application; no web page to check",
-      "checked_at": "2026-12-11T20:01:44.455328+00:00",
+      "checked_at": "2026-12-12T09:13:10.486493+00:00",
       "failure_checks": 0
     },
     "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=CXAZAZB&sid=YYAZD&jid=BAZYAZAZAZGT&a=dwVoVYfJngc%253d": {
@@ -151009,7 +151009,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Program-Project-Analytics-Intelligence-Lead/49018",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.748248+00:00",
+      "checked_at": "2026-12-12T09:13:11.092375+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/sales-development-representative-german-at-linkedin-4480907532?position=21&pageNum=0&refId=PvBV%2FtgPf9Tc9b9Dvlrj9w%3D%3D&trackingId=EhK76gpZF7CUoHxiZIurhQ%3D%3D": {
@@ -151397,11 +151397,11 @@
       "failure_checks": 0
     },
     "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Associate-Sr-Associate---Customer-Excellence---Medical-Solution--Medical-Information---German-Hub_R-115996": {
-      "http_status": 429,
+      "http_status": 200,
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Associate-Sr-Associate---Customer-Excellence---Medical-Solution--Medical-Information---German-Hub_R-115996",
-      "status": "blocked",
-      "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:48.400811+00:00",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:05.226850+00:00",
       "failure_checks": 0
     },
     "https://www.google.com/about/careers/applications/jobs/results/73952157048414918-strategic-operations-manager-payments-service-delivery-trust-and-safety": {
@@ -151521,8 +151521,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54503/Assistant-Financial-Controller",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-09T05:33:29.773290+00:00",
-      "failure_checks": 8
+      "checked_at": "2026-12-12T09:13:10.866601+00:00",
+      "failure_checks": 10
     },
     "https://ats.rippling.com/rippling/jobs/cf1b7489-4578-4a7a-93eb-107564848b5f": {
       "http_status": 200,
@@ -151873,7 +151873,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8405555",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.117129+00:00",
+      "checked_at": "2026-12-12T09:13:09.355827+00:00",
       "failure_checks": 0
     },
     "https://www.mongodb.com/careers/job/?gh_jid=8394208": {
@@ -152345,7 +152345,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Project-Director-Life-Sciences/49074",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.704187+00:00",
+      "checked_at": "2026-12-12T09:13:11.019994+00:00",
       "failure_checks": 0
     },
     "https://careers.wtwco.com/jobs/pensions-legal-consultant-dublin-county-dublin-ireland": {
@@ -152385,7 +152385,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Civil-Designer-Water-Design-Build/49065",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.739522+00:00",
+      "checked_at": "2026-12-12T09:13:11.021542+00:00",
       "failure_checks": 0
     },
     "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/84559/": {
@@ -154417,7 +154417,7 @@
       "final_url": "https://apply.careers.microsoft.com/careers/job/1970393557106779",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-09T05:33:05.022643+00:00",
+      "checked_at": "2026-12-12T09:13:01.839765+00:00",
       "failure_checks": 0
     },
     "https://www.dpsgroupglobal.com/job/equipment-sign-off-engineer/": {
@@ -154505,8 +154505,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/54488/Junior-Technical-Consultant-Cork",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-09T05:33:29.817286+00:00",
-      "failure_checks": 10
+      "checked_at": "2026-12-12T09:13:10.915086+00:00",
+      "failure_checks": 12
     },
     "https://jobs.bostonscientific.com/job/Cork-Manager-Senior-Manager-EH&S-C/1455491700/": {
       "http_status": 200,
@@ -155097,7 +155097,7 @@
       "final_url": "https://apply.careers.microsoft.com/careers?start=0&location=Ireland&pid=1970393557079381&sort_by=distance&filter_include_remote=1&filter_include_relocation=0#app",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-05T21:47:33.630483+00:00",
+      "checked_at": "2026-12-12T09:13:01.830152+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8446475": {
@@ -155105,7 +155105,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8446475",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.118031+00:00",
+      "checked_at": "2026-12-12T09:13:09.356721+00:00",
       "failure_checks": 0
     },
     "https://www.gasnetworks.ie/node/3696": {
@@ -155153,7 +155153,7 @@
       "final_url": "https://apply.careers.microsoft.com/careers/apply?pid=1970393557079381",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-05T21:48:11.755241+00:00",
+      "checked_at": "2026-12-12T09:13:01.830691+00:00",
       "failure_checks": 0
     },
     "https://careers.datadoghq.com/detail/8445859/?gh_jid=8445859": {
@@ -155175,19 +155175,19 @@
     "mailto:recruit@gasnetworks.ie?subject=Project Delivery Engineer - Renewable Energy - Ref No. GNI184": {
       "status": "unverified",
       "reason": "Email application; no web page to check",
-      "checked_at": "2026-12-11T20:01:44.455290+00:00",
+      "checked_at": "2026-12-12T09:13:10.486442+00:00",
       "failure_checks": 0
     },
     "mailto:recruit@gasnetworks.ie?subject=Safety Systems Engineer - Ref No. GNI182": {
       "status": "unverified",
       "reason": "Email application; no web page to check",
-      "checked_at": "2026-12-11T20:01:44.455311+00:00",
+      "checked_at": "2026-12-12T09:13:10.486466+00:00",
       "failure_checks": 0
     },
     "mailto:recruit@gasnetworks.ie?subject=Senior Analyst  - Ref No. GNI186": {
       "status": "unverified",
       "reason": "Email application; no web page to check",
-      "checked_at": "2026-12-11T20:01:44.455320+00:00",
+      "checked_at": "2026-12-12T09:13:10.486482+00:00",
       "failure_checks": 0
     },
     "https://job-boards.greenhouse.io/intercom/jobs/8446044": {
@@ -155259,7 +155259,7 @@
       "final_url": "https://apply.careers.microsoft.com/careers/job/1970393557113403",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-09T05:33:05.080209+00:00",
+      "checked_at": "2026-12-12T09:13:01.839964+00:00",
       "failure_checks": 0
     },
     "https://www.dcu.ie/people/people/annabel-hennessy": {
@@ -155639,11 +155639,11 @@
       "failure_checks": 0
     },
     "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Sr-Associate---Clinical-Systems-Management_R-116454-1": {
-      "http_status": 429,
+      "http_status": 200,
       "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Sr-Associate---Clinical-Systems-Management_R-116454-1",
-      "status": "blocked",
-      "reason": "Automated check blocked (HTTP 429)",
-      "checked_at": "2026-12-08T21:04:47.641039+00:00",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.391528+00:00",
       "failure_checks": 0
     },
     "https://ie.linkedin.com/jobs/view/account-executive-german-talent-solutions-at-linkedin-4443944969?position=15&pageNum=0&refId=6i7tDH7UhO2b95tIk%2BIDNw%3D%3D&trackingId=Ro0Dyf0iYLnwgbbeuaxYkA%3D%3D": {
@@ -158379,7 +158379,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Clerk-of-Works/49347",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.600835+00:00",
+      "checked_at": "2026-12-12T09:13:10.768949+00:00",
       "failure_checks": 0
     },
     "https://jobs.smartrecruiters.com/AbbVie/3743990017271637-qualified-person": {
@@ -158395,7 +158395,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Senior-Scheduler/49356",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.628112+00:00",
+      "checked_at": "2026-12-12T09:13:10.820547+00:00",
       "failure_checks": 0
     },
     "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZBFEV&a=FH1ckSP%252fGQE%253d": {
@@ -159515,7 +159515,7 @@
       "final_url": "https://careers.toasttab.com/jobs?gh_jid=8462909",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.395244+00:00",
+      "checked_at": "2026-12-12T09:13:10.172015+00:00",
       "failure_checks": 0
     },
     "https://stripe.com/jobs/search?gh_jid=8446427": {
@@ -159627,8 +159627,8 @@
       "final_url": "https://careers.opentext.com/us/en/job/53717/Sr-Cloud-Systems-Engineer",
       "status": "unreachable",
       "reason": "Employer page explicitly reports job unavailable",
-      "checked_at": "2026-12-08T21:04:51.064151+00:00",
-      "failure_checks": 2
+      "checked_at": "2026-12-12T09:13:10.767475+00:00",
+      "failure_checks": 4
     },
     "https://jobs.smartrecruiters.com/AECOM2/744000165966816-architect-aviation": {
       "http_status": 200,
@@ -159747,7 +159747,7 @@
       "final_url": "https://www.accenture.com/ie-en/careers/jobdetails?id=R00372162_en&title=Business+Analyst+-+New+Associate",
       "status": "reachable",
       "reason": "HTTP success; vacancy availability may require the employer page",
-      "checked_at": "2026-12-08T21:04:43.149262+00:00",
+      "checked_at": "2026-12-12T09:13:01.838349+00:00",
       "failure_checks": 0
     },
     "https://www.accenture.com/ie-en/careers/jobdetails?id=R00372160_en&title=Business+Analyst+-+New+Associate": {
@@ -160632,34 +160632,34 @@
     },
     "https://careers.toasttab.com/jobs?gh_jid=8467555": {
       "http_status": 202,
-      "final_url": "https://careers.toasttab.com/jobs?gh_jid=8467555",
+      "final_url": "https://careers.toasttab.com/jobs/it-service-desk-analyst-dublin-county-dublin-ireland?gh_jid=8467555",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.396399+00:00",
+      "checked_at": "2026-12-12T09:13:10.175583+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8472679": {
       "http_status": 202,
-      "final_url": "https://careers.toasttab.com/jobs?gh_jid=8472679",
+      "final_url": "https://careers.toasttab.com/jobs/backend-software-engineer-ii-funds-management-dublin-county-dublin-ireland-93467f36-242b-4fb1-a0ab-dc115444260e?gh_jid=8472679",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.407190+00:00",
+      "checked_at": "2026-12-12T09:13:10.185272+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8476643": {
       "http_status": 202,
-      "final_url": "https://careers.toasttab.com/jobs?gh_jid=8476643",
+      "final_url": "https://careers.toasttab.com/en-US/jobs/8476643?gh_jid=8476643",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.408759+00:00",
+      "checked_at": "2026-12-12T09:13:10.383583+00:00",
       "failure_checks": 0
     },
     "https://careers.toasttab.com/jobs?gh_jid=8476672": {
       "http_status": 202,
-      "final_url": "https://careers.toasttab.com/jobs?gh_jid=8476672",
+      "final_url": "https://careers.toasttab.com/en-US/jobs/8476672?gh_jid=8476672",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.418621+00:00",
+      "checked_at": "2026-12-12T09:13:10.421961+00:00",
       "failure_checks": 0
     },
     "https://apply.careers.microsoft.com/careers?start=0&location=Ireland&pid=1970393557113988&sort_by=distance&filter_include_remote=1&filter_include_relocation=0#app": {
@@ -161739,7 +161739,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Seasonal-Ecologist-Cork/49564",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.669632+00:00",
+      "checked_at": "2026-12-12T09:13:10.941337+00:00",
       "failure_checks": 0
     },
     "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156972BR": {
@@ -161763,7 +161763,7 @@
       "final_url": "https://careers.jacobs.com/en_US/careers/JobDetail/Seasonal-Ecologist-Dublin/49565",
       "status": "unverified",
       "reason": "Empty response",
-      "checked_at": "2026-12-11T20:01:44.680484+00:00",
+      "checked_at": "2026-12-12T09:13:10.972781+00:00",
       "failure_checks": 0
     },
     "https://jobs.eir.care/jobs/detail/service-executive-fixed-term-contract-2201": {
@@ -162909,104 +162909,410 @@
       "reason": "HTTP success; vacancy availability may require the employer page",
       "checked_at": "2026-12-11T20:01:31.390551+00:00",
       "failure_checks": 0
+    },
+    "https://careers.datadoghq.com/detail/8469403/?gh_jid=8469403": {
+      "http_status": 200,
+      "final_url": "https://careers.datadoghq.com/detail/8469403/?gh_jid=8469403",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:01.830987+00:00",
+      "failure_checks": 0
+    },
+    "https://www.metacareers.com/profile/job_details/1886061252565030": {
+      "http_status": 200,
+      "final_url": "https://www.metacareers.com/profile/job_details/1886061252565030/",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:01.843665+00:00",
+      "failure_checks": 0
+    },
+    "https://www.workhuman.com/company/careers/list/senior-strategic-account-manager-62a9fc31/": {
+      "http_status": 200,
+      "final_url": "https://www.workhuman.com/company/careers/list/senior-strategic-account-manager-62a9fc31/",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:02.767060+00:00",
+      "failure_checks": 0
+    },
+    "https://www.accenture.com/ie-en/careers/jobdetails?id=R00314479_en&title=Planning+%26+Scheduling+Consultant+%E2%80%93+Infrastructure+%26+Capital+Projects": {
+      "http_status": 200,
+      "final_url": "https://www.accenture.com/ie-en/careers/jobdetails?id=R00314479_en&title=Planning+%26+Scheduling+Consultant+%E2%80%93+Infrastructure+%26+Capital+Projects",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:01.831480+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/sales-development-representative-german-at-linkedin-4480907532?position=22&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=5VKUZ8t8bPkl4vl2tJQcwg%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/sales-development-representative-german-at-linkedin-4480907532?position=22&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=5VKUZ8t8bPkl4vl2tJQcwg%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.116412+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/account-executive-german-talent-solutions-at-linkedin-4443944969?position=12&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=AjGCY%2BrmTeb%2Fn8Q%2BXKCqkA%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/account-executive-german-talent-solutions-at-linkedin-4443944969?position=12&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=AjGCY%2BrmTeb%2Fn8Q%2BXKCqkA%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.276437+00:00",
+      "failure_checks": 0
+    },
+    "https://careers.dcc.ie/flogasbritain/job/Leicester-Senior-HR-Coordinator-LE7-1PF/1457280233/": {
+      "http_status": 200,
+      "final_url": "https://careers.dcc.ie/flogasbritain/job/Leicester-Senior-HR-Coordinator-LE7-1PF/1457280233/",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.009389+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/talent-account-executive-talent-solutions-french-at-linkedin-4486178112?position=9&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=U93W9Q2zEe88mHmWsedNBg%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/talent-account-executive-talent-solutions-french-at-linkedin-4486178112?position=9&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=U93W9Q2zEe88mHmWsedNBg%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.972259+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/talent-account-executive-talent-solutions-staffing-french-at-linkedin-4498540952?position=14&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=o7jGNw%2BTNOyzcMqjh%2F8fnQ%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/talent-account-executive-talent-solutions-staffing-french-at-linkedin-4498540952?position=14&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=o7jGNw%2BTNOyzcMqjh%2F8fnQ%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:04.226219+00:00",
+      "failure_checks": 0
+    },
+    "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Associate---Customer-Excellence---Medical-Solution--Medical-Information---Spanish-Hub_R-116959": {
+      "http_status": 429,
+      "final_url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Ireland-Cork/Associate---Customer-Excellence---Medical-Solution--Medical-Information---Spanish-Hub_R-116959",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:05.032741+00:00",
+      "failure_checks": 0
+    },
+    "https://apply.careers.microsoft.com/careers/job/1970393557114903": {
+      "http_status": 200,
+      "final_url": "https://apply.careers.microsoft.com/careers/job/1970393557114903",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:01.840171+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-director-german-talent-solutions-staffing-at-linkedin-4443227997?position=5&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=HQhs8NYjbNJkipevqFnjLQ%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-director-german-talent-solutions-staffing-at-linkedin-4443227997?position=5&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=HQhs8NYjbNJkipevqFnjLQ%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:04.986510+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/sales-development-representative-swedish-speaker-at-linkedin-4499269173?position=16&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=XKt8BgBPAUlLM%2BpN8Lpd2A%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/sales-development-representative-swedish-speaker-at-linkedin-4499269173?position=16&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=XKt8BgBPAUlLM%2BpN8Lpd2A%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:03.958789+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/account-executive-sales-solutions-uki-region-at-linkedin-4495288043?position=6&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=0gGIRNvAJKWhWJxNtreDcw%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/account-executive-sales-solutions-uki-region-at-linkedin-4495288043?position=6&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=0gGIRNvAJKWhWJxNtreDcw%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:03.776166+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/senior-customer-success-manager-sales-solutions-11-month-fixed-term-contract-dublin-at-linkedin-4500258156?position=25&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=7%2BrErRYakLYV%2FhnPJzv4FA%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/senior-customer-success-manager-sales-solutions-11-month-fixed-term-contract-dublin-at-linkedin-4500258156?position=25&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=7%2BrErRYakLYV%2FhnPJzv4FA%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:05.106077+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/account-executive-french-linkedin-sales-solutions-at-linkedin-4493657599?position=18&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=pDzakY1lG9VQ5klW%2B14asw%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/account-executive-french-linkedin-sales-solutions-at-linkedin-4493657599?position=18&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=pDzakY1lG9VQ5klW%2B14asw%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:04.061063+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/account-executive-german-talent-solutions-staffing-at-linkedin-4461128065?position=11&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=40dReqYJoTA0EECewYhr6g%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/account-executive-german-talent-solutions-staffing-at-linkedin-4461128065?position=11&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=40dReqYJoTA0EECewYhr6g%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:04.113931+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/sales-development-representative-dutch-speaker-at-linkedin-4498134500?position=2&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=ThRXCXKZ2DjsfEfoN9Wyww%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/sales-development-representative-dutch-speaker-at-linkedin-4498134500?position=2&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=ThRXCXKZ2DjsfEfoN9Wyww%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:03.782553+00:00",
+      "failure_checks": 0
+    },
+    "https://www.accenture.com/ie-en/careers/jobdetails?id=R00381227_en&title=API+Sales+Rep+-+French+speaking+%28CL10%29": {
+      "http_status": 200,
+      "final_url": "https://www.accenture.com/ie-en/careers/jobdetails?id=R00381227_en&title=API+Sales+Rep+-+French+speaking+%28CL10%29",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:01.838795+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-account-executive-talent-solutions-nordic-at-linkedin-4490436320?position=23&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=lVRyAJ%2F9S2z2gwZz3h0D%2Fw%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-account-executive-talent-solutions-nordic-at-linkedin-4490436320?position=23&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=lVRyAJ%2F9S2z2gwZz3h0D%2Fw%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:04.370506+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/talent-account-executive-talent-solutions-staffing-italian-french-at-linkedin-4482862538?position=10&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=VoyVo7c1wKEDqL2DzxLDkw%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/talent-account-executive-talent-solutions-staffing-italian-french-at-linkedin-4482862538?position=10&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=VoyVo7c1wKEDqL2DzxLDkw%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:04.511682+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/senior-account-executive-portfolio-spain-linkedin-marketing-solutions-at-linkedin-4500027237?position=19&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=Qae4BlKvBCoNppixJWIltA%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/senior-account-executive-portfolio-spain-linkedin-marketing-solutions-at-linkedin-4500027237?position=19&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=Qae4BlKvBCoNppixJWIltA%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:04.599685+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-director-german-talent-solutions-at-linkedin-4444457199?position=20&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=lxMBa33d4gSucuJfwcquPg%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-director-german-talent-solutions-at-linkedin-4444457199?position=20&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=lxMBa33d4gSucuJfwcquPg%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:04.647100+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-executive-german-talent-solutions-at-linkedin-4486855564?position=4&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=tJ8XkbU95GaK56Xnp40EnA%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-executive-german-talent-solutions-at-linkedin-4486855564?position=4&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=tJ8XkbU95GaK56Xnp40EnA%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:04.877798+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-executive-talent-solutions-italian-at-linkedin-4495512178?position=1&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=8T%2BHeEoNw%2Fa2ear2u2Idew%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-executive-talent-solutions-italian-at-linkedin-4495512178?position=1&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=8T%2BHeEoNw%2Fa2ear2u2Idew%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:04.948263+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-account-director-german-talent-solutions-staffing-%C2%A0-at-linkedin-4445950960?position=8&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=EOJuNqIs2JK9%2FP0cusV8jQ%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-account-director-german-talent-solutions-staffing-%C2%A0-at-linkedin-4445950960?position=8&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=EOJuNqIs2JK9%2FP0cusV8jQ%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:04.986315+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-associate-account-director-german-talent-solutions-at-linkedin-4443342094?position=21&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=jzNOzznZvLu4UatYeHbVyQ%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-associate-account-director-german-talent-solutions-at-linkedin-4443342094?position=21&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=jzNOzznZvLu4UatYeHbVyQ%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:04.963708+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/senior-account-executive-german-sales-solutions-at-linkedin-4441958021?position=7&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=gF2JCsCbtCI7wa8D8ZDIaQ%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/senior-account-executive-german-sales-solutions-at-linkedin-4441958021?position=7&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=gF2JCsCbtCI7wa8D8ZDIaQ%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:03.818149+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-associate-account-director-german-talent-solutions-staffing-at-linkedin-4445699881?position=17&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=J0rGoHO8%2F5nC3xnus3iJvQ%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-associate-account-director-german-talent-solutions-staffing-at-linkedin-4445699881?position=17&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=J0rGoHO8%2F5nC3xnus3iJvQ%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:05.030807+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/account-director-talent-solutions-greek-speaking-at-linkedin-4500248743?position=15&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=d7odRem6hDkJ0TvnktmvaA%3D%3D": {
+      "http_status": 429,
+      "final_url": "https://ie.linkedin.com/jobs/view/account-director-talent-solutions-greek-speaking-at-linkedin-4500248743?position=15&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=d7odRem6hDkJ0TvnktmvaA%3D%3D",
+      "status": "blocked",
+      "reason": "Automated check blocked (HTTP 429)",
+      "checked_at": "2026-12-12T09:13:03.947712+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-executive-german-talent-solutions-staffing-at-linkedin-4496597630?position=3&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=DY9JaUZnSZX9%2BcWlD4h56A%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/register-your-interest-senior-account-executive-german-talent-solutions-staffing-at-linkedin-4496597630?position=3&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=DY9JaUZnSZX9%2BcWlD4h56A%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:05.011588+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/linkedin-sales-solutions-senior-account-director-%E2%80%93-emeal-mid-market-enterprise-spanish-italian-region-dublin-at-linkedin-4497641046?position=13&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=I7kiltFJ3hncBwuBcmNzQw%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/linkedin-sales-solutions-senior-account-director-%E2%80%93-emeal-mid-market-enterprise-spanish-italian-region-dublin-at-linkedin-4497641046?position=13&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=I7kiltFJ3hncBwuBcmNzQw%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:05.254126+00:00",
+      "failure_checks": 0
+    },
+    "https://ie.linkedin.com/jobs/view/senior%E2%80%AFaccount-executive-%E2%80%AFportfolio-israel-%E2%80%AFgrowth%E2%80%AF-%E2%80%AFmid-market-linkedin-marketing-solutions%E2%80%AF-at-linkedin-4498157952?position=24&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=NB6%2BUOX393VoCV4znNy5vw%3D%3D": {
+      "http_status": 200,
+      "final_url": "https://ie.linkedin.com/jobs/view/senior%E2%80%AFaccount-executive-%E2%80%AFportfolio-israel-%E2%80%AFgrowth%E2%80%AF-%E2%80%AFmid-market-linkedin-marketing-solutions%E2%80%AF-at-linkedin-4498157952?position=24&pageNum=0&refId=C9Nc1Bu1gikdxp5eloppzg%3D%3D&trackingId=NB6%2BUOX393VoCV4znNy5vw%3D%3D",
+      "status": "reachable",
+      "reason": "HTTP success; vacancy availability may require the employer page",
+      "checked_at": "2026-12-12T09:13:05.254992+00:00",
+      "failure_checks": 0
     }
   },
-  "completed_at": "2026-12-11T20:02:56.979935+00:00",
-  "checked_urls": 2902,
+  "completed_at": "2026-12-12T09:14:23.199956+00:00",
+  "checked_urls": 2835,
   "status_counts": {
-    "reachable": 2671,
-    "blocked": 160,
-    "unverified": 50,
-    "unreachable": 14,
+    "reachable": 2649,
+    "blocked": 110,
+    "unverified": 48,
+    "unreachable": 21,
     "error": 7
   },
   "last_cleanup": {
-    "at": "2026-12-11T20:02:56.979935+00:00",
+    "at": "2026-12-12T09:14:23.199956+00:00",
     "duplicates": [],
     "unavailable": [
       {
-        "url": "https://ericsson.pinpointhq.com/en/postings/121c1a12-b678-47ee-bbac-22587f93f947",
-        "company": "Ericsson",
-        "title": "Field Innovation Manager (old)",
-        "reason": "HTTP 404"
-      },
-      {
-        "url": "https://careers.opentext.com/us/en/job/52405/Lead-AI-Developer",
+        "url": "https://careers.opentext.com/us/en/job/53717/Sr-Cloud-Systems-Engineer",
         "company": "OpenText",
-        "title": "Lead AI Developer external link open in new tab",
+        "title": "Sr. Cloud Systems Engineer external link open in new tab",
         "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://careers.opentext.com/us/en/job/54387/Lead-Cloud-Applications-Developer-HPE-NonStop-Tandem",
-        "company": "OpenText",
-        "title": "Lead Cloud Applications Developer - HPE NonStop/Tandem",
-        "reason": "Employer page explicitly reports job unavailable"
-      },
-      {
-        "url": "https://careers.opentext.com/us/en/job/52404/Lead-AI-Developer",
+        "url": "https://careers.opentext.com/us/en/job/52306/Lead-AI-Developer",
         "company": "OpenText",
         "title": "Lead AI Developer",
         "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://careers.opentext.com/us/en/job/54254/Legal-Counsel",
+        "url": "https://careers.opentext.com/us/en/job/52388/Lead-AI-Developer",
         "company": "OpenText",
-        "title": "Legal Counsel",
+        "title": "Lead AI Developer",
         "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://careers.opentext.com/us/en/job/54171/Senior-Data-Center-Engineer",
-        "company": "OpenText",
-        "title": "Senior Data Center Engineer",
-        "reason": "Employer page explicitly reports job unavailable"
-      },
-      {
-        "url": "https://careers.opentext.com/us/en/job/52389/Principal-AI-Developer",
+        "url": "https://careers.opentext.com/us/en/job/52284/Principal-AI-Developer",
         "company": "OpenText",
         "title": "Principal AI Developer",
         "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://careers.opentext.com/us/en/job/54027/Director-Product-Management",
-        "company": "OpenText",
-        "title": "Director, Product Management",
-        "reason": "Employer page explicitly reports job unavailable"
-      },
-      {
-        "url": "https://careers.opentext.com/us/en/job/52282/Principal-AI-Developer",
+        "url": "https://careers.opentext.com/us/en/job/54242/Principal-AI-Developer",
         "company": "OpenText",
         "title": "Principal AI Developer",
         "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://careers.opentext.com/us/en/job/28667/Systems-Integration-Analyst-APJ-EMEA",
+        "url": "https://careers.opentext.com/us/en/job/54488/Junior-Technical-Consultant-Cork",
         "company": "OpenText",
-        "title": "Systems Integration Analyst - APJ & EMEA",
+        "title": "Junior Technical Consultant - Cork",
         "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://careers.opentext.com/us/en/job/54474/Sr-AI-Developer",
+        "url": "https://careers.opentext.com/us/en/job/53177/Principal-AI-Developer",
         "company": "OpenText",
-        "title": "Sr AI Developer",
+        "title": "Principal AI Developer",
         "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://www.wellsfargojobs.com/en/jobs/r-553633/lead-compliance-operational-risk-officer-vp/",
-        "company": "Wells Fargo",
-        "title": "Lead Compliance & Operational Risk Officer - VP",
-        "reason": "HTTP 404"
+        "url": "https://careers.opentext.com/us/en/job/51502/Sr-Cloud-Applications-Engineer-SRE-Cork",
+        "company": "OpenText",
+        "title": "Sr. Cloud Applications Engineer (SRE) | Cork",
+        "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://www.wellsfargojobs.com/en/jobs/r-551932/credit-risk-officer-senior-assistant-vice-president/",
-        "company": "Wells Fargo",
-        "title": "Credit Risk Officer - Senior Assistant Vice President",
-        "reason": "HTTP 404"
+        "url": "https://careers.opentext.com/us/en/job/50382/Senior-Site-Reliability-Engineer",
+        "company": "OpenText",
+        "title": "Senior Site Reliability Engineer",
+        "reason": "Employer page explicitly reports job unavailable"
       },
       {
-        "url": "https://www.ucc.ie/en/hr/eap/",
-        "company": "University College Cork (UCC)",
-        "title": "Employee Assistance Programme",
-        "reason": "HTTP 404"
+        "url": "https://careers.opentext.com/us/en/job/54305/Senior-Cloud-Applications-Engineer-Monitoring-Observability",
+        "company": "OpenText",
+        "title": "Senior Cloud Applications Engineer - Monitoring & Observability",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/54120/Lead-Privacy-Analyst",
+        "company": "OpenText",
+        "title": "Lead Privacy Analyst external link open in new tab",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/54371/Assistant-Financial-Controller-24-Months-Contract-Cork",
+        "company": "OpenText",
+        "title": "Assistant Financial Controller (24-Months Contract) - Cork",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/52406/Principal-AI-Developer",
+        "company": "OpenText",
+        "title": "Principal AI Developer",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/54241/Lead-AI-Developer",
+        "company": "OpenText",
+        "title": "Lead AI Developer",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/53998/Sr-Manager-AI-Development-R-D",
+        "company": "OpenText",
+        "title": "Sr Manager, AI Development (R&D)",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/54475/Sr-AI-Developer-Architecture",
+        "company": "OpenText",
+        "title": "Sr AI Developer (Architecture)",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/53595/Principal-Client-Success-Manager-German-speaker",
+        "company": "OpenText",
+        "title": "Principal Client Success Manager - German speaker",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/52162/Sr-Site-Reliability-Administrator",
+        "company": "OpenText",
+        "title": "Sr. Site Reliability Administrator",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/53499/Sr-Consultant-CCM",
+        "company": "OpenText",
+        "title": "Sr. Consultant - CCM",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/53782/Lead-Site-Reliability-Engineer",
+        "company": "OpenText",
+        "title": "Lead Site Reliability Engineer",
+        "reason": "Employer page explicitly reports job unavailable"
+      },
+      {
+        "url": "https://careers.opentext.com/us/en/job/54503/Assistant-Financial-Controller",
+        "company": "OpenText",
+        "title": "Assistant Financial Controller",
+        "reason": "Employer page explicitly reports job unavailable"
       }
     ]
   },
