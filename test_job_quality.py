@@ -20,6 +20,9 @@ assert classify_response(200, '<p>Browse jobs</p>', j['url'], 'https://example.c
 assert check_url('mailto:recruit@example.com')['status'] == 'unverified'
 assert sorted({job['url'].strip() for job in [{'url': ' https://example.com/job/1 '}, {'url': None}, {'url': ''}] if isinstance(job.get('url'), str) and job['url'].strip()}) == ['https://example.com/job/1']
 now = datetime.now(timezone.utc)
+malformed_data = {'jobs': [deepcopy(j), {**deepcopy(j), 'url': None}], 'graduate_early_careers': {'jobs': [deepcopy(j)]}}
+apply_quality(malformed_data, {'urls': {j['url']: {'status': 'reachable', 'reason': 'test', 'checked_at': now.isoformat()}}})
+assert len(malformed_data['jobs']) == 1 and malformed_data['job_link_audit']['malformed_removed'] == 1
 for status, failures, age, expected in [('blocked',2,0,1),('error',2,0,1),('unreachable',1,0,1),('unreachable',2,0,0),('unreachable',2,25,1)]:
     data={'jobs':[deepcopy(j)],'graduate_early_careers':{'jobs':[deepcopy(j)]}}
     report={'urls':{j['url']:{'status':status,'reason':'test','failure_checks':failures,'checked_at':(now-timedelta(hours=age)).isoformat()}}}

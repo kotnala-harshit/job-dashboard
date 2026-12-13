@@ -57,7 +57,8 @@ def deduplicate(jobs, checks=None):
 
 def apply_quality(data, report):
     checks = report.get("urls", {})
-    jobs, duplicates = deduplicate(data["jobs"], checks)
+    malformed = [job for job in data["jobs"] if not isinstance(job.get("url"), str) or not job["url"].strip()]
+    jobs, duplicates = deduplicate([job for job in data["jobs"] if isinstance(job.get("url"), str) and job["url"].strip()], checks)
     removed, kept = [], []
     for job in jobs:
         check = checks.get(job.get("url"), {})
@@ -83,5 +84,5 @@ def apply_quality(data, report):
         if item["state"] == "working" and not counts.get(item["company"]):
             item.update(state="configured_zero", reason="Listed links unavailable; check employer for replacement vacancies")
     data["coverage_state_counts"] = dict(Counter(x["state"] for x in data.get("coverage_diagnostics", [])))
-    data["job_link_audit"] = {"completed_at": report.get("completed_at"), "checked_urls": report.get("checked_urls", 0), "status_counts": report.get("status_counts", {}), "duplicates_removed": len(duplicates), "unreachable_removed": len(removed), "remaining_status_counts": dict(Counter(j["link_check"]["status"] for j in kept))}
+    data["job_link_audit"] = {"completed_at": report.get("completed_at"), "checked_urls": report.get("checked_urls", 0), "status_counts": report.get("status_counts", {}), "duplicates_removed": len(duplicates), "unreachable_removed": len(removed), "malformed_removed": len(malformed), "remaining_status_counts": dict(Counter(j["link_check"]["status"] for j in kept))}
     return duplicates, removed
