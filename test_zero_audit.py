@@ -138,11 +138,12 @@ def check():
     assert scrape.CONNECTOR_HEALTH["Visa"]["live"] is False
     import json
     row = {"city": "Dublin", "country": "Ireland", "lever_id": "one", "slug": "analyst-dublin", "job_title": "Analyst"}
-    session = SimpleNamespace(get=lambda *a, **k: SimpleNamespace(text="let allJobs = " + json.dumps([row, {**row, "city": "London", "country": "United Kingdom"}]) + ";", raise_for_status=lambda: None))
+    veeva_response = SimpleNamespace(text="let allJobs = " + json.dumps([row, {**row, "city": "London", "country": "United Kingdom"}]) + ";", raise_for_status=lambda: None)
+    session = SimpleNamespace(get=lambda *a, **k: veeva_response)
     with patch.object(scrape, "_session", return_value=session):
         jobs = zero_audit.collect_veeva()
         assert len(jobs) == 1 and jobs[0]["url"] == "https://careers.veeva.com/job/one/analyst-dublin/"
-    session.get.return_value.text = "<html>feed moved</html>"
+    veeva_response.text = "<html>feed moved</html>"
     with patch.object(scrape, "_session", return_value=session):
         assert zero_audit.collect_veeva() == []
         assert scrape.CONNECTOR_HEALTH["Veeva Systems"]["live"] is False
