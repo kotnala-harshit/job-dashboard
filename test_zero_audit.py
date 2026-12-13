@@ -142,6 +142,10 @@ def check():
     with patch.object(scrape, "_session", return_value=session):
         jobs = zero_audit.collect_veeva()
         assert len(jobs) == 1 and jobs[0]["url"] == "https://careers.veeva.com/job/one/analyst-dublin/"
+    session.get.return_value.text = "<html>feed moved</html>"
+    with patch.object(scrape, "_session", return_value=session):
+        assert zero_audit.collect_veeva() == []
+        assert scrape.CONNECTOR_HEALTH["Veeva Systems"]["live"] is False
     kefron = '<div class="job-opening"><a class="job-link" href="/Embed/Job/1">Analyst</a><span class="job-location">Dublin, Ireland</span></div>'
     assert zero_audit.official_page_jobs("Kefron", kefron)[0]["url"] == "https://kefron.hirehive.com/Embed/Job/1"
 

@@ -395,7 +395,11 @@ def collect_veeva():
     response = scrape._session().get(url, timeout=25)
     response.raise_for_status()
     # The search page embeds the complete feed before applying browser filters.
-    rows = json.JSONDecoder().raw_decode(response.text.split("let allJobs = ", 1)[1])[0]
+    marker = re.search(r"(?:let|var|const)\s+allJobs\s*=\s*", response.text)
+    if not marker:
+        scrape._mark_connector_health("Veeva Systems", False, "Official feed changed shape; no embedded job list found", url)
+        return []
+    rows = json.JSONDecoder().raw_decode(response.text[marker.end():])[0]
     jobs = []
     for row in rows:
         location = f"{row.get('city', '')}, {row.get('country', '')}"
