@@ -3621,8 +3621,10 @@ def oracle_complete_zero(rows, total):
 
 
 def audit_refresh_rows(rows, collected, batch):
-    recovered = [row for row in rows if row.get("status") in {"jobs_found", "verified_zero"} and row["company"] not in collected]
-    return list({row["company"]: row for row in recovered + batch}.values())
+    # Keep the rotating audit bounded. Previously this also appended every
+    # historical jobs_found/verified_zero row, turning a 10-company batch into
+    # 85 collectors and pushing the workflow past its 45-minute scrape limit.
+    return list({row["company"]: row for row in batch if row["company"] not in collected}.values())
 
 
 def scrape_oracle_candidate_experience(

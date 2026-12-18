@@ -9,8 +9,8 @@ import zero_audit
 
 def check():
     rows = [{"company": "empty", "status": "verified_zero"}, {"company": "repaired", "status": "jobs_found"}, {"company": "unknown", "status": "needs_attention"}]
-    assert [r["company"] for r in scrape.audit_refresh_rows(rows, {"repaired"}, [])] == ["empty"]
-    assert len(scrape.audit_refresh_rows(rows, set(), rows[:1])) == 2
+    assert scrape.audit_refresh_rows(rows, {"repaired"}, []) == []
+    assert [r["company"] for r in scrape.audit_refresh_rows(rows, set(), rows[:1])] == ["empty"]
     assert scrape.oracle_complete_zero([{"PrimaryLocation": "Germany"}], 1)
     for entries, total in [([{"PrimaryLocation": "Ireland"}], 1), ([{"PrimaryLocation": "Germany"}], 2), ([{}], 1), ([{"PrimaryLocation": "Germany", "secondaryLocations": [{"Name": "Dublin"}]}], 1), ([{"PrimaryLocation": "Remote EMEA"}], 1)]:
         assert not scrape.oracle_complete_zero(entries, total)
