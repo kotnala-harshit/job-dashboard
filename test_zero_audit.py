@@ -12,6 +12,7 @@ def check():
     assert scrape.audit_refresh_rows(rows, {"repaired"}, []) == []
     assert [r["company"] for r in scrape.audit_refresh_rows(rows, set(), rows[:1])] == ["empty"]
     assert scrape.oracle_complete_zero([{"PrimaryLocation": "Germany"}], 1)
+    assert scrape.rescue_zero_companies_with_aggregators([], [], max_companies=20, start=0) == []
     for entries, total in [([{"PrimaryLocation": "Ireland"}], 1), ([{"PrimaryLocation": "Germany"}], 2), ([{}], 1), ([{"PrimaryLocation": "Germany", "secondaryLocations": [{"Name": "Dublin"}]}], 1), ([{"PrimaryLocation": "Remote EMEA"}], 1)]:
         assert not scrape.oracle_complete_zero(entries, total)
     now = datetime.now(timezone.utc)

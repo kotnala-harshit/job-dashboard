@@ -3156,7 +3156,7 @@ def rescue_priority_ireland_employers(results):
             print(f"priority-rescue/{company}: {accepted} Ireland jobs")
     return rescued
 
-def rescue_zero_companies_with_aggregators(results, company_registry, max_companies=80):
+def rescue_zero_companies_with_aggregators(results, company_registry, max_companies=80, start=0):
     """Target aggregators by employer for configured connectors that returned zero.
 
     The old broad aggregator query only fetched the first page of Ireland results,
@@ -3174,10 +3174,11 @@ def rescue_zero_companies_with_aggregators(results, company_registry, max_compan
         for j in results
         if (j.get("ats") or "").lower() in direct_sources
     }
-    targets = [
+    all_targets = [
         x["company"] for x in company_registry
         if x.get("automatic") and _company_key(x["company"]) not in live
-    ][:max_companies]
+    ]
+    targets = all_targets[start:start + max_companies]
 
     rescued = []
     for company in targets:
@@ -3207,7 +3208,7 @@ def rescue_zero_companies_with_aggregators(results, company_registry, max_compan
             print(f"zero-rescue/{company}: {accepted} Ireland jobs")
         time.sleep(0.12)
 
-    print(f"Zero-company targeted rescue: {len(rescued)} jobs across {len(targets)} checked companies")
+    print(f"Zero-company targeted rescue: {len(rescued)} jobs across {len(targets)} checked companies (offset {start}/{len(all_targets)})")
     return rescued
 
 def scrape_adzuna(country: str, query: str):
@@ -25180,6 +25181,16 @@ def main():
                 workers=4,
                 timeout_seconds=180,
             )
+
+            # Keep normal scheduled refreshes useful for employers whose public
+            # board is discoverable only through an aggregator. Rotate 20 targets
+            # per run; this is bounded so aggregator latency cannot recreate the
+            # old full-audit timeout.
+            rescue_registry = build_company_registry(include_cache=True)
+            rescue_targets = sum(1 for item in rescue_registry if item.get("automatic"))
+            rescue_width = 20
+            rescue_offset = (datetime.now(timezone.utc).hour % max(1, (rescue_targets + rescue_width - 1) // rescue_width)) * rescue_width
+            results.extend(rescue_zero_companies_with_aggregators(results, rescue_registry, max_companies=rescue_width, start=rescue_offset))
 
     # AMD and Citi are explicitly promoted into FAST because their official
     # direct boards are important to the dashboard. Keep every other direct
