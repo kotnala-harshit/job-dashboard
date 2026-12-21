@@ -2,7 +2,7 @@
   "companies": {
     "Accenture": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "14496960",
@@ -298,11 +298,11 @@
         "R00383058"
       ],
       "distinct_jobs_seen": 291,
-      "current_live_jobs": 90
+      "current_live_jobs": 71
     },
     "Citi": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.citi.com/job/dublin/account-bank-payments-specialist/287/98742214336",
@@ -361,6 +361,7 @@
         "https://jobs.citi.com/job/dublin/head-of-solution-architecture-services-tech-director/287/104631980240",
         "https://jobs.citi.com/job/dublin/investor-senior-client-service-officer-hybrid/287/100996381632",
         "https://jobs.citi.com/job/dublin/it-quality-senior-manager/287/104029746048",
+        "https://jobs.citi.com/job/dublin/java-developer-with-kotlin/287/104886278512",
         "https://jobs.citi.com/job/dublin/java-devops-engineer-digital-assets-vp/287/100164784160",
         "https://jobs.citi.com/job/dublin/java-software-engineer-avp/287/102161039296",
         "https://jobs.citi.com/job/dublin/java-software-engineer-avp/287/98054517888",
@@ -445,12 +446,12 @@
         "https://jobs.citi.com/job/dublin/wintel-c-net-and-sql-developer/287/104034763824",
         "https://jobs.citi.com/job/dublin/worldlink-network-operations-analyst/287/100386551008"
       ],
-      "distinct_jobs_seen": 139,
-      "current_live_jobs": 21
+      "distinct_jobs_seen": 140,
+      "current_live_jobs": 22
     },
     "Apple": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.apple.com/en-ie/details/200642499-1418/software-automation-engineer-localisation-release-engineering",
@@ -551,6 +552,7 @@
         "https://jobs.apple.com/en-ie/details/200688459-1418/java-engineer-radar-engineering",
         "https://jobs.apple.com/en-ie/details/200688460-0562/site-reliability-engineering-radar-engineering",
         "https://jobs.apple.com/en-ie/details/200688460-1418/site-reliability-engineering-radar-engineering",
+        "https://jobs.apple.com/en-ie/details/200688712-0562/performance-engineer-radar-engineering",
         "https://jobs.apple.com/en-ie/details/200688712-1418/performance-engineer-radar-engineering",
         "https://jobs.apple.com/en-ie/details/200688716-1418/early-careers-quality-engineer-radar-engineering",
         "https://jobs.apple.com/en-ie/details/200688716-1418/java-quality-engineer-radar-engineering",
@@ -600,14 +602,15 @@
         "https://jobs.apple.com/en-ie/details/200698747-0562/growth-learning-program-manager-apple-ads-dublin",
         "https://jobs.apple.com/en-ie/details/200699529-1418/network-operations-engineer",
         "https://jobs.apple.com/en-ie/details/200699543-1418/sap-test-lead",
+        "https://jobs.apple.com/en-ie/details/200699543-1418/test-orchestration-lead",
         "https://jobs.apple.com/en-ie/details/200700055-1418/site-reliability-engineer-ets-insight-team"
       ],
-      "distinct_jobs_seen": 148,
+      "distinct_jobs_seen": 150,
       "current_live_jobs": 40
     },
     "Google": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.google.com/about/careers/applications/jobs/results/100072989575258822-technical-program-manager-technical-excellence-physical-security",
@@ -1095,6 +1098,7 @@
         "https://www.google.com/about/careers/applications/jobs/results/95525817504670406-senior-data-center-power-protection-controls-engineering",
         "https://www.google.com/about/careers/applications/jobs/results/95631076684112582-senior-strategic-agency-manager-google-customer-solutions-english-danish",
         "https://www.google.com/about/careers/applications/jobs/results/95707764398924486-account-manager-customer-onboarding-gcs-kickstart-english-hebrew",
+        "https://www.google.com/about/careers/applications/jobs/results/95763379662004934-account-executive-new-business-sales-northern-europe-multiple-languages",
         "https://www.google.com/about/careers/applications/jobs/results/95767430084600518-senior-engineering-analyst",
         "https://www.google.com/about/careers/applications/jobs/results/95834620284543686-customer-growth-associate-google-customer-solutions-dutch-market-english-dutch",
         "https://www.google.com/about/careers/applications/jobs/results/95842760321311430-account-strategist-small-business-services-english-czechslovak",
@@ -1131,12 +1135,12 @@
         "https://www.google.com/about/careers/applications/jobs/results?location=Ireland&page=5",
         "https://www.google.com/about/careers/applications/jobs/results?location=Ireland&page=6"
       ],
-      "distinct_jobs_seen": 520,
-      "current_live_jobs": 68
+      "distinct_jobs_seen": 521,
+      "current_live_jobs": 64
     },
     "Microsoft": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://apply.careers.microsoft.com/careers/apply?pid=1970393556938961",
@@ -1489,6 +1493,7 @@
         "https://apply.careers.microsoft.com/careers/job/1970393557138609",
         "https://apply.careers.microsoft.com/careers/job/1970393557138773",
         "https://apply.careers.microsoft.com/careers/job/1970393557138785",
+        "https://apply.careers.microsoft.com/careers/job/1970393557141667",
         "https://apply.careers.microsoft.com/careers?location=Ireland#app",
         "https://apply.careers.microsoft.com/careers?location=Ireland%2C+Dublin&hl=en",
         "https://apply.careers.microsoft.com/careers?start=0&location=Ireland&pid=1970393556984386&sort_by=distance&filter_include_remote=1&filter_include_relocation=0#app",
@@ -1633,12 +1638,12 @@
         "https://apply.careers.microsoft.com/careers?start=60&location=Ireland&pid=1970393557051024&sort_by=distance&filter_include_remote=1&filter_include_relocation=0#app",
         "https://apply.careers.microsoft.com/careers?start=60&location=Ireland&pid=1970393557052849&sort_by=distance&filter_include_remote=1&filter_include_relocation=0#app"
       ],
-      "distinct_jobs_seen": 493,
-      "current_live_jobs": 43
+      "distinct_jobs_seen": 494,
+      "current_live_jobs": 15
     },
     "Meta": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.metacareers.com/profile/job_details/1001245402541256",
@@ -1734,7 +1739,7 @@
     },
     "TikTok": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://lifeattiktok.com/search/7395213560504944947",
@@ -1799,7 +1804,7 @@
     },
     "EY Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.ey.com/ey/job/Alpharetta-CE-Business-Administration-and-Risk-Leader-GA-30009/1459738933/",
@@ -1831,6 +1836,7 @@
         "https://careers.ey.com/ey/job/Dublin-2-Climate-Change-and-Sustainability-Services-%28CCaSS%29-Senior-Consultant/1418389833/",
         "https://careers.ey.com/ey/job/Dublin-2-Collections-Manager/1454192633/",
         "https://careers.ey.com/ey/job/Dublin-2-Communications-Associate-External-Communications/1465176333/",
+        "https://careers.ey.com/ey/job/Dublin-2-Communications-Manager/1468366733/",
         "https://careers.ey.com/ey/job/Dublin-2-Communications-Senior-Manager-External-Communications/1450880233/",
         "https://careers.ey.com/ey/job/Dublin-2-Contingent-Workforce-Manager/1465554533/",
         "https://careers.ey.com/ey/job/Dublin-2-Creative-Operations-Manager/1427966533/",
@@ -2172,12 +2178,12 @@
         "https://eyglobal.yello.co/jobs/qFTwq_gek3Zt2bdaqmMUCQ?job_board_id=c1riT--B2O-KySgYWsZO1Q",
         "https://eyglobal.yello.co/jobs/x6OjGjkItNxT_bGIVvE3Hw?job_board_id=c1riT--B2O-KySgYWsZO1Q"
       ],
-      "distinct_jobs_seen": 369,
-      "current_live_jobs": 126
+      "distinct_jobs_seen": 370,
+      "current_live_jobs": 127
     },
     "NetApp": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.netapp.com/job/cork/associate-inside-sales-rep-dutch-speaker/27600/103422687232",
@@ -2300,7 +2306,7 @@
     },
     "Version 1": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://api.smartrecruiters.com/v1/companies/version1/postings/744000130548638",
@@ -2558,29 +2564,34 @@
         "https://jobs.smartrecruiters.com/Version1/744000167721312-aspire-gsc-service-desk-level-1-level-2-analyst",
         "https://jobs.smartrecruiters.com/Version1/744000167903404-junior-java-developer",
         "https://jobs.smartrecruiters.com/Version1/744000167904136-qa-test-engineer",
-        "https://jobs.smartrecruiters.com/Version1/744000167905099-java-full-stack-developer"
+        "https://jobs.smartrecruiters.com/Version1/744000167905099-java-full-stack-developer",
+        "https://jobs.smartrecruiters.com/Version1/744000168200434-senior-ai-data-engineer"
       ],
-      "distinct_jobs_seen": 256,
-      "current_live_jobs": 45
+      "distinct_jobs_seen": 257,
+      "current_live_jobs": 46
     },
     "Infosys": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/148920BR",
         "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/151570BR",
         "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/152085BR",
+        "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/154670BR",
         "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156971BR",
         "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/156972BR",
-        "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157273BR"
+        "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157273BR",
+        "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157444BR",
+        "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157445BR",
+        "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/157446BR"
       ],
-      "distinct_jobs_seen": 6,
-      "current_live_jobs": 3
+      "distinct_jobs_seen": 10,
+      "current_live_jobs": 7
     },
     "Wells Fargo": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.wellsfargojobs.com/en/jobs/r-551932/credit-risk-officer-senior-assistant-vice-president/",
@@ -2599,7 +2610,7 @@
         "https://careers.cognizant.com/global-en/jobs/47161/outreach-operations-specialist-with-spanish-language/"
       ],
       "distinct_jobs_seen": 3,
-      "current_live_jobs": 2
+      "current_live_jobs": 0
     },
     "Hitachi Energy": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
@@ -2621,7 +2632,7 @@
     },
     "Aon": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.aon.com/event-28806/jobs/104230",
@@ -2635,7 +2646,7 @@
     },
     "AstraZeneca": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.astrazeneca.com/job/dublin/advanced-manufacturing-technician-api-apicom/7684/101129506320",
@@ -2665,7 +2676,7 @@
     },
     "Bank of America": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.bankofamerica.com/en-us/job-detail/25045353/manual-ethical-hacker-web-applications-multiple-locations",
@@ -2712,12 +2723,13 @@
         "https://careers.bankofamerica.com/en-us/job-detail/26044562/technology-feature-lead-net-angular-dublin-ireland",
         "https://careers.bankofamerica.com/en-us/job-detail/26044612/quality-engineer-dublin-ireland",
         "https://careers.bankofamerica.com/en-us/job-detail/26045611/balance-management-analysis-dublin-ireland",
+        "https://careers.bankofamerica.com/en-us/job-detail/26046826/emea-malware-defence-senior-mra-analyst-multiple-locations",
         "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/Dublin/Credit-Solutions-Advisor---Tassajara---Bilingual-Mandarin-Required_26040223-1",
         "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/Dublin/Relationship-Banker---Northwest-Columbus--OH---Hayden-Crossing--Powell--Lewis-Center-and-Worthington_26037762",
         "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/Dublin/Relationship-Banker_26039110"
       ],
-      "distinct_jobs_seen": 47,
-      "current_live_jobs": 16
+      "distinct_jobs_seen": 48,
+      "current_live_jobs": 17
     },
     "Aiven": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
@@ -2739,7 +2751,7 @@
     },
     "A&L Goodbody": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.algoodbody.com/careers/legalprofessionals/banking-finance-solicitor-finance",
@@ -2783,7 +2795,7 @@
     },
     "Jacobs": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.jacobs.com/en_US/careers/JobDetail/Administrator-Tunnel-Contract-Administration-Technical-Services/48268",
@@ -2882,6 +2894,7 @@
         "https://careers.jacobs.com/en_US/careers/JobDetail/Quantity-Surveyor-Electrical-Instrumentation/48956",
         "https://careers.jacobs.com/en_US/careers/JobDetail/Quantity-Surveyor-Mechanical/48953",
         "https://careers.jacobs.com/en_US/careers/JobDetail/Rail-Engineering-Manager/48614",
+        "https://careers.jacobs.com/en_US/careers/JobDetail/Resident-Archaeologist/50110",
         "https://careers.jacobs.com/en_US/careers/JobDetail/Risk-Analyst-Intern-Dublin/47531",
         "https://careers.jacobs.com/en_US/careers/JobDetail/Seasonal-Ecologist-Cork/49564",
         "https://careers.jacobs.com/en_US/careers/JobDetail/Seasonal-Ecologist-Dublin/49565",
@@ -2911,12 +2924,12 @@
         "https://careers.jacobs.com/en_US/careers/JobDetail/Structural-Engineer-Tool-Install/48186",
         "https://careers.jacobs.com/en_US/careers/JobDetail/Utilities-Manager/43588"
       ],
-      "distinct_jobs_seen": 124,
+      "distinct_jobs_seen": 125,
       "current_live_jobs": 7
     },
     "AIB (Allied Irish Banks)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.aib.ie/aib/job/Belfast-AIB-UK-Graduate-Programme-2027-GB/1373069457/",
@@ -2976,6 +2989,7 @@
         "https://jobs.aib.ie/aib/job/Dublin-Head-of-Fraud-Compliance-Advisory-&-Transaction-Monitoring-IE/1374072057/",
         "https://jobs.aib.ie/aib/job/Dublin-Head-of-Non-Financial-Risk-&-Control-IE/1377293257/",
         "https://jobs.aib.ie/aib/job/Dublin-Homes-Advisor%2C-Dublin-IE/1373701757/",
+        "https://jobs.aib.ie/aib/job/Dublin-Homes-Advisor-IE/1380757757/",
         "https://jobs.aib.ie/aib/job/Dublin-IBM-MQ-Specialist-IE/1379522757/",
         "https://jobs.aib.ie/aib/job/Dublin-Infrastructure-Transformation-&-Platform-Modernisation-Lead%2C-Dublin-IE/1373573957/",
         "https://jobs.aib.ie/aib/job/Dublin-Junior-Quantitative-Analyst-Credit-Model-Validation-IE/1374292157/",
@@ -3032,12 +3046,12 @@
         "https://jobs.aib.ie/aib/job/Tipperary-Branch-Customer-Advisor%2C-Nenagh-IE/1374214857/",
         "https://jobs.aib.ie/aib/job/Various-Locations-Financial-Planning-Advisor%2C-Customer-Financial-Planning%2C-North-Region-IE/1376467757/"
       ],
-      "distinct_jobs_seen": 112,
-      "current_live_jobs": 16
+      "distinct_jobs_seen": 113,
+      "current_live_jobs": 17
     },
     "Boston Scientific": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.bostonscientific.com/job/Clonmel-Documentation-Clerical-S3/1444478700/",
@@ -3128,7 +3142,7 @@
     },
     "Johnson Controls": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.johnsoncontrols.com/job/WD30274018",
@@ -3235,6 +3249,7 @@
         "https://jobs.johnsoncontrols.com/job/WD30285978",
         "https://jobs.johnsoncontrols.com/job/WD30285979",
         "https://jobs.johnsoncontrols.com/job/WD30286018",
+        "https://jobs.johnsoncontrols.com/job/WD30286267",
         "https://jobs.johnsoncontrols.com/job/WD30286374",
         "https://jobs.johnsoncontrols.com/job/WD30286380",
         "https://jobs.johnsoncontrols.com/job/WD30286442",
@@ -3251,9 +3266,10 @@
         "https://jobs.johnsoncontrols.com/job/WD30287913",
         "https://jobs.johnsoncontrols.com/job/WD30288299",
         "https://jobs.johnsoncontrols.com/job/WD30288310",
-        "https://jobs.johnsoncontrols.com/job/WD30288435"
+        "https://jobs.johnsoncontrols.com/job/WD30288435",
+        "https://jobs.johnsoncontrols.com/job/WD30288678"
       ],
-      "distinct_jobs_seen": 121,
+      "distinct_jobs_seen": 123,
       "current_live_jobs": 20
     },
     "Revenue": {
@@ -3272,7 +3288,7 @@
     },
     "Ryanair": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.ryanair.com/jobs/aircraft-maintenance-engineering-apprenticeship-open-day/",
@@ -3561,7 +3577,7 @@
     },
     "BNP Paribas Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.bnpparibas.ie/en/jobs/account-manager/",
@@ -3588,11 +3604,11 @@
         "https://www.bnpparibas.ie/en/jobs/senior-surveyor-associate-divisional-directorprofessional-services/"
       ],
       "distinct_jobs_seen": 22,
-      "current_live_jobs": 3
+      "current_live_jobs": 4
     },
     "AMCS Group": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.amcsgroup.com/careers/business-development-representative-french-speaking-214596/",
@@ -3650,7 +3666,7 @@
     },
     "Auxilion": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.auxilion.com/careers/business-development-manager",
@@ -3671,7 +3687,7 @@
     },
     "BioMarin": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.biomarin.com/job/associate-director-gvp-compliance-2/",
@@ -3703,6 +3719,7 @@
         "https://www.biomarin.com/job/graduate-engineer/",
         "https://www.biomarin.com/job/graduate-scientist/",
         "https://www.biomarin.com/job/maintenance-planner-scheduler/",
+        "https://www.biomarin.com/job/maintenance-technician/",
         "https://www.biomarin.com/job/manufacturing-apprentice/",
         "https://www.biomarin.com/job/medical-director-uk-ireland/",
         "https://www.biomarin.com/job/operations-manager-global-external-operations/",
@@ -3738,12 +3755,12 @@
         "https://www.biomarin.com/job/talent-acquisition-specialist/",
         "https://www.biomarin.com/job/training-capability-and-compliance-lead/"
       ],
-      "distinct_jobs_seen": 63,
-      "current_live_jobs": 4
+      "distinct_jobs_seen": 64,
+      "current_live_jobs": 10
     },
     "Amazon": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "10374718",
@@ -4293,11 +4310,11 @@
         "https://www.amazon.jobs/en/jobs/10633291/software-development-manager-network-capacity-operations-optical"
       ],
       "distinct_jobs_seen": 545,
-      "current_live_jobs": 57
+      "current_live_jobs": 51
     },
     "Squarespace": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "http://www.squarespace.com/about/careers?gh_jid=7796885",
@@ -4318,7 +4335,7 @@
     },
     "Pinterest": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.pinterestcareers.com/jobs/?gh_jid=7507652",
@@ -4363,7 +4380,7 @@
     },
     "Asana": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.asana.com/jobs/apply/7477015?gh_jid=7477015",
@@ -4385,7 +4402,7 @@
     },
     "Airbnb": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.airbnb.com/positions/7946318?gh_jid=7946318",
@@ -4401,14 +4418,15 @@
         "https://careers.airbnb.com/positions/8358671?gh_jid=8358671",
         "https://careers.airbnb.com/positions/8378197?gh_jid=8378197",
         "https://careers.airbnb.com/positions/8413908?gh_jid=8413908",
-        "https://careers.airbnb.com/positions/8428596?gh_jid=8428596"
+        "https://careers.airbnb.com/positions/8428596?gh_jid=8428596",
+        "https://careers.airbnb.com/positions/8499345?gh_jid=8499345"
       ],
-      "distinct_jobs_seen": 14,
-      "current_live_jobs": 2
+      "distinct_jobs_seen": 15,
+      "current_live_jobs": 3
     },
     "Coinbase": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.coinbase.com/careers/positions/7407956?gh_jid=7407956",
@@ -4429,7 +4447,7 @@
     },
     "Intercom": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/intercom/jobs/4763626",
@@ -4530,14 +4548,15 @@
         "https://job-boards.greenhouse.io/intercom/jobs/8487194",
         "https://job-boards.greenhouse.io/intercom/jobs/8487195",
         "https://job-boards.greenhouse.io/intercom/jobs/8497763",
-        "https://job-boards.greenhouse.io/intercom/jobs/8501452"
+        "https://job-boards.greenhouse.io/intercom/jobs/8501452",
+        "https://job-boards.greenhouse.io/intercom/jobs/8505942"
       ],
-      "distinct_jobs_seen": 99,
-      "current_live_jobs": 54
+      "distinct_jobs_seen": 100,
+      "current_live_jobs": 52
     },
     "Reddit": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/reddit/jobs/7909463",
@@ -4552,7 +4571,7 @@
     },
     "Twilio": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/twilio/jobs/7394811",
@@ -4596,7 +4615,7 @@
     },
     "Datadog": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.datadoghq.com/detail/5283132/?gh_jid=5283132",
@@ -4671,7 +4690,7 @@
     },
     "HubSpot": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.hubspot.com/en/jobs/5983376?gh_jid=5983376",
@@ -4778,11 +4797,11 @@
         "https://www.hubspot.com/careers/jobs/8402059?gh_jid=8402059"
       ],
       "distinct_jobs_seen": 102,
-      "current_live_jobs": 3
+      "current_live_jobs": 1
     },
     "Stripe": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://stripe.com/jobs/search?gh_jid=4921361",
@@ -4932,6 +4951,7 @@
         "https://stripe.com/jobs/search?gh_jid=8311071",
         "https://stripe.com/jobs/search?gh_jid=8315954",
         "https://stripe.com/jobs/search?gh_jid=8318707",
+        "https://stripe.com/jobs/search?gh_jid=8318745",
         "https://stripe.com/jobs/search?gh_jid=8319459",
         "https://stripe.com/jobs/search?gh_jid=8319461",
         "https://stripe.com/jobs/search?gh_jid=8319491",
@@ -4987,12 +5007,12 @@
         "https://stripe.com/jobs/search?gh_jid=8486347",
         "https://stripe.com/jobs/search?gh_jid=8486948"
       ],
-      "distinct_jobs_seen": 201,
-      "current_live_jobs": 86
+      "distinct_jobs_seen": 202,
+      "current_live_jobs": 85
     },
     "Qualtrics": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.qualtrics.com/careers/us/en/job/7792805?gh_jid=7792805",
@@ -5015,7 +5035,7 @@
     },
     "Klaviyo": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.klaviyo.com/careers/jobs/7737859003?gh_jid=7737859003",
@@ -5057,11 +5077,11 @@
         "https://www.klaviyo.com/careers/jobs/8237002003?gh_jid=8237002003"
       ],
       "distinct_jobs_seen": 37,
-      "current_live_jobs": 7
+      "current_live_jobs": 5
     },
     "Okta": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.okta.com/company/careers/job-listing/?gh_jid=7560775",
@@ -5150,7 +5170,7 @@
     },
     "Toast": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.toasttab.com/jobs?gh_jid=7731560",
@@ -5240,6 +5260,7 @@
         "https://careers.toasttab.com/jobs?gh_jid=8429804",
         "https://careers.toasttab.com/jobs?gh_jid=8446475",
         "https://careers.toasttab.com/jobs?gh_jid=8462909",
+        "https://careers.toasttab.com/jobs?gh_jid=8464490",
         "https://careers.toasttab.com/jobs?gh_jid=8464992",
         "https://careers.toasttab.com/jobs?gh_jid=8464994",
         "https://careers.toasttab.com/jobs?gh_jid=8467555",
@@ -5250,12 +5271,12 @@
         "https://careers.toasttab.com/jobs?gh_jid=8485126",
         "https://careers.toasttab.com/jobs?gh_jid=8485314"
       ],
-      "distinct_jobs_seen": 96,
-      "current_live_jobs": 33
+      "distinct_jobs_seen": 97,
+      "current_live_jobs": 34
     },
     "Flipdish": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.eu.greenhouse.io/flipdish/jobs/4912878101",
@@ -5271,7 +5292,7 @@
     },
     "Tines": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/tines/jobs/6103937004",
@@ -5298,7 +5319,7 @@
     },
     "Notion": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/notion/021f4891-c95f-41de-b8fc-66d285f57851",
@@ -5359,7 +5380,7 @@
     },
     "MongoDB": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.mongodb.com/careers/job/?gh_jid=6826191",
@@ -5482,6 +5503,7 @@
         "https://www.mongodb.com/careers/job/?gh_jid=8300245",
         "https://www.mongodb.com/careers/job/?gh_jid=8300961",
         "https://www.mongodb.com/careers/job/?gh_jid=8305915",
+        "https://www.mongodb.com/careers/job/?gh_jid=8306655",
         "https://www.mongodb.com/careers/job/?gh_jid=8313416",
         "https://www.mongodb.com/careers/job/?gh_jid=8318370",
         "https://www.mongodb.com/careers/job/?gh_jid=8325493",
@@ -5549,8 +5571,8 @@
         "https://www.mongodb.com/careers/job/?gh_jid=8487283",
         "https://www.mongodb.com/careers/job/?gh_jid=8495000"
       ],
-      "distinct_jobs_seen": 186,
-      "current_live_jobs": 76
+      "distinct_jobs_seen": 187,
+      "current_live_jobs": 77
     },
     "Zscaler": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
@@ -5566,7 +5588,7 @@
     },
     "Wayflyer": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/wayflyer/23335cf0-8d8d-4dd1-98af-2ce67b06deb7",
@@ -5591,7 +5613,7 @@
     },
     "ClickUp": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/clickup/1cb8eaf1-f7cd-4236-8695-6ba807a43512",
@@ -5616,7 +5638,7 @@
     },
     "OpenAI": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/openai/0331f23d-bb84-4931-b509-c0b91980f46c",
@@ -5675,7 +5697,7 @@
     },
     "Snowflake": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/snowflake/0ddafec6-21fb-4b2a-b7ba-7d137695340c",
@@ -5710,7 +5732,7 @@
         "https://jobs.ashbyhq.com/snowflake/fd243b3a-c1ec-4af9-a829-75bbe961cfe9"
       ],
       "distinct_jobs_seen": 30,
-      "current_live_jobs": 15
+      "current_live_jobs": 14
     },
     "Genesys": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
@@ -6561,7 +6583,7 @@
     },
     "Salesforce": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/AI-Builder--Emerging-Talent---Arabic-Market_JR343472",
@@ -6854,6 +6876,7 @@
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Salesforce-Marketing-Cloud---AI-Sales-Executive--Polish-Speaking_JR358511-1",
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior--Account-SE_JR353800-1",
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Account-Executive---SMB--German-Speaking-_JR349588",
+        "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Account-Solution-Engineer-SMB---German-Speaking_JR373244",
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Account-Solution-Engineer_JR363386-1",
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Account-Solution-Engineer_JR368598-1",
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Senior-Accountant--M-A_JR358595",
@@ -6969,8 +6992,8 @@
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/XMLNAME--CEMS-Students--Commercial-Graduate-Rotation-Program---Sales-Path_JR364583-1",
         "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Remote/Lead-Solution-Engineer-Mulesoft--Turkish-speaker_JR359335-1"
       ],
-      "distinct_jobs_seen": 404,
-      "current_live_jobs": 113
+      "distinct_jobs_seen": 405,
+      "current_live_jobs": 104
     },
     "Elavon": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
@@ -7723,7 +7746,7 @@
     },
     "Arista Networks": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://api.smartrecruiters.com/v1/companies/aristanetworks/postings/744000001334065",
@@ -7781,9 +7804,10 @@
         "https://jobs.smartrecruiters.com/AristaNetworks/744000154118269-financial-accountant",
         "https://jobs.smartrecruiters.com/AristaNetworks/744000158515859-security-operations-center-soc-analyst",
         "https://jobs.smartrecruiters.com/AristaNetworks/744000164814840-software-engineer-graduate-2026-2027",
-        "https://jobs.smartrecruiters.com/AristaNetworks/744000167241100-senior-c-software-engineer-fully-remote"
+        "https://jobs.smartrecruiters.com/AristaNetworks/744000167241100-senior-c-software-engineer-fully-remote",
+        "https://jobs.smartrecruiters.com/AristaNetworks/744000168259197-software-engineer-graduate-2026-2027"
       ],
-      "distinct_jobs_seen": 56,
+      "distinct_jobs_seen": 57,
       "current_live_jobs": 6
     },
     "Workday": {
@@ -7962,7 +7986,7 @@
     },
     "State Street": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Bangalore-India/Digital-Assets-Product-Development-lead--AVP_R-788189",
@@ -7986,6 +8010,7 @@
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Associate-FIX-Analyst--Charles-River-Development--Officer_R-798870/apply",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Associate-Systems-Analyst--Charles-River-Development--Officer_R-799675",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Associate-Systems-Analyst--Charles-River-Development--Officer_R-799675/apply",
+        "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Citrix-Infrastructure-Engineer--Charels-River-Development--Assistant-Vice-President_R-802449",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Citrix-Infrastructure-Engineer--Charels-River-Development--Assistant-Vice-President_R-802449/apply",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Client-Relationship-Manager--Officer--State-Street-Global-Advisors_R-798885",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Client-Services-Manager--Assistant-Vice-President_R-800915",
@@ -8123,6 +8148,7 @@
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Systems-Analyst--SaaS-Operations--Charles-River-Development--Assistant-Vice-President-2_R-799477/apply",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Systems-Analyst--SaaS-Operations-Onboarding_R-800812",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Systems-Analyst--SaaS-Operations-Onboarding_R-800812/apply",
+        "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/T26-9766-Software-Engineering---Development--VP_R-797796",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/T26-9766-Software-Engineering---Development--VP_R-797796/apply",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Technical-Delivery-Manager--Charles-River-Development--Assistant-Vice-President_R-794312",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Technical-Delivery-Manager--Charles-River-Development--Assistant-Vice-President_R-794312/apply",
@@ -8142,6 +8168,7 @@
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Transfer-Agency--Senior-Associate_R-800227-1/apply",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Transfer-Agency-Senior-Associate_R-800231",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Transfer-Agency-Senior-Associate_R-800231/apply",
+        "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Transfer-Agent--Associate-2_R-801908",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Dublin-2-Ireland/Transfer-Agent--Associate-2_R-801908/apply",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Kilkenny-Ireland/AI-Orchestration-Engineer_R-794424",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Kilkenny-Ireland/AI-Orchestration-Engineer_R-794424/apply",
@@ -8244,12 +8271,12 @@
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Application-Security-Engineer---ADR_R-795086",
         "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Business-Risk-Management-Alternatives--Managing-Director_R-799041"
       ],
-      "distinct_jobs_seen": 278,
-      "current_live_jobs": 11
+      "distinct_jobs_seen": 281,
+      "current_live_jobs": 18
     },
     "Marsh McLennan": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Cluj-Napoca---Decembrie/Product-Owner--Mars-Tech_R_365602",
@@ -8315,6 +8342,7 @@
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dublin---Frame/Junior-Commercial-Enablement-Specialist_R_372476/apply",
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dublin---Frame/Junior-Investment-Consultant_R_372630",
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dublin---Frame/Junior-Investment-Consultant_R_372630/apply",
+        "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dublin---Frame/Lead-AI-Engineer---Agentic-AI_R_375301/apply",
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dublin---Frame/Lead-AI-Engineer_R_370557",
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dublin---Frame/Lead-AI-Engineer_R_370557/apply",
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Dublin---Frame/Lead-Agentic-AI-Engineer_R_370975-1",
@@ -8361,8 +8389,8 @@
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Tower-Place-East/Global-Data-Solutions-Leader-for-the-Investments-and-Retirement-team_R_362059",
         "https://mmc.wd1.myworkdayjobs.com/MMC/job/Madrid---Castellana/Business-Analysis--Data-Science---AI-Specialist_R_358185"
       ],
-      "distinct_jobs_seen": 108,
-      "current_live_jobs": 7
+      "distinct_jobs_seen": 109,
+      "current_live_jobs": 10
     },
     "Intel": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
@@ -8527,7 +8555,7 @@
     },
     "AbbVie": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://api.smartrecruiters.com/v1/companies/abbvie/postings/3743990013615156",
@@ -8748,7 +8776,7 @@
     },
     "Agilent Technologies": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/Ireland-Little-Island-Euro-Hse/Qualification-Profile--Agilent-University-Coordinator-for-Customer-Training--Temporary-position-_4040511",
@@ -8845,7 +8873,7 @@
     },
     "Johnson & Johnson": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Post-Doc---AI-Safety_R-103081",
@@ -8889,6 +8917,7 @@
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/Lead-Engineer--Evidence-Management_R-109872-1",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/Maintenance-Technician_R-096830-1",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/Maintenance-Technician_R-110191",
+        "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/Manager--Plan-Capabilities--OMP-CoE-_R-117458-1",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/Manufacturing-Engineering-Team-Lead--Repack-_R-115286",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/Principal-Scientist--Microbiological-Quality---Sterility-Assurance_R-101977",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/Process-Engineer_R-099488",
@@ -8920,6 +8949,7 @@
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/XMLNAME-2027-Graduate-Process-Engineer_R-105577",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Limerick-Ireland/XMLNAME-2027-Graduate-Quality-Engineer_R-105368",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Little-Island-Cork-Ireland/Controlling---Inventory---Finance-Manager_R-103021",
+        "https://jj.wd5.myworkdayjobs.com/JJ/job/Little-Island-Cork-Ireland/Maintenance-Craftsperson--Electrical-_R-114265",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Little-Island-Cork-Ireland/Manager--Transcend-IMO_R-106995-1",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Little-Island-Cork-Ireland/Mechanical-Craft-Fitter_R-114230",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Little-Island-Cork-Ireland/QC-Analyst-Microbiology_R-116670",
@@ -8990,6 +9020,7 @@
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Ringaskiddy-Cork-Ireland/Sr-Manager--EHSS-Assur-Strat-Standards-OE_R-085489-1",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Ringaskiddy-Cork-Ireland/Sr-Manager--Global-Control-Tower-Ops_R-091664",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Ringaskiddy-Cork-Ireland/Sr-Mgr-Deliver-Value-Chain_R-112445",
+        "https://jj.wd5.myworkdayjobs.com/JJ/job/Ringaskiddy-Cork-Ireland/Sr-Mgr-PMO_R-117011",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Ringaskiddy-Cork-Ireland/Sr-Project-Manager_R-112428",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Ringaskiddy-Cork-Ireland/Strategic-Program-Procurement-Manager_R-112855",
         "https://jj.wd5.myworkdayjobs.com/JJ/job/Ringaskiddy-Cork-Ireland/Subregional-Security-Lead-Europe-West_R-117204",
@@ -9065,12 +9096,12 @@
         "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/XMLNAME-2027-Graduate-Process-Engineer---Orthopedics_R-095952",
         "https://jj.wd5.myworkdayjobs.com/job/Ringaskiddy-Cork-Ireland/XMLNAME-2027-Graduate-Production-Planning---Scheduling-Analyst---Orthopedics_R-095074"
       ],
-      "distinct_jobs_seen": 216,
-      "current_live_jobs": 24
+      "distinct_jobs_seen": 219,
+      "current_live_jobs": 6
     },
     "AECOM": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://api.smartrecruiters.com/v1/companies/AECOM2/postings/744000140741139",
@@ -9514,7 +9545,7 @@
     },
     "AIG": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-20T22:49:01.767638+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://aig.wd1.myworkdayjobs.com/aig/job/Dublin/A-H-Travel-Complex-Adjuster_JR2600705",
@@ -9551,11 +9582,11 @@
         "https://aig.wd1.myworkdayjobs.com/aig/job/VA-Reston/Director--Security-Operations-Enablement_JR2602913"
       ],
       "distinct_jobs_seen": 32,
-      "current_live_jobs": 0
+      "current_live_jobs": 9
     },
     "Barclays": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "100032500688",
@@ -9676,11 +9707,11 @@
         "https://search.jobs.barclays/error"
       ],
       "distinct_jobs_seen": 116,
-      "current_live_jobs": 8
+      "current_live_jobs": 7
     },
     "Motorola Solutions": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Cork-Ireland---Business-CNTR-ZEI16/Android-Platform-Engineer_R68046",
@@ -9708,7 +9739,7 @@
     },
     "BearingPoint": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.eu.greenhouse.io/bearingpoint/jobs/4196152101",
@@ -9864,7 +9895,7 @@
     },
     "CarTrawler": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://corporate.cartrawler.com/en-gb/careers/opportunities/045093a8-37ee-4e03-844a-d2e3b8b8c7e9",
@@ -9933,7 +9964,7 @@
     },
     "Concentrix (Ireland)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://cnx.wd1.myworkdayjobs.com/external_global/job/Ireland-Dublin--Santry/Account-Manager_R1629025",
@@ -10134,7 +10165,7 @@
     },
     "Anthropic": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/anthropic/jobs/4641822008",
@@ -10168,14 +10199,16 @@
         "https://job-boards.greenhouse.io/anthropic/jobs/5496910008",
         "https://job-boards.greenhouse.io/anthropic/jobs/5498169008",
         "https://job-boards.greenhouse.io/anthropic/jobs/5503786008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5508620008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5511175008",
         "https://job-boards.greenhouse.io/anthropic/jobs/5513387008"
       ],
-      "distinct_jobs_seen": 32,
-      "current_live_jobs": 8
+      "distinct_jobs_seen": 34,
+      "current_live_jobs": 10
     },
     "CitySwift": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://cityswift.com/job-post/?gh_jid=7762442003",
@@ -10248,7 +10281,7 @@
     },
     "Dillon Eustace": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "Dillon Eustace | Solicitor | Dublin",
@@ -10260,7 +10293,7 @@
     },
     "Ericsson": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://ericsson.pinpointhq.com/en/postings/121c1a12-b678-47ee-bbac-22587f93f947"
@@ -10400,7 +10433,7 @@
     },
     "GE HealthCare": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Cork/Autoclave-C-Q-Engineer---fixed-term-position_R4050129-1/apply",
@@ -10452,7 +10485,7 @@
     },
     "Cisco": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Dublin-Ireland/Credit-Underwriter_2028385/apply",
@@ -10462,6 +10495,7 @@
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Dublin-Ireland/Solutions-Engineer_2027948-1/apply",
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Engineering-Product-Management-Specialist_2029369/apply",
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Engineering-Product-Manager_2027646/apply",
+        "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Engineering-Program-Manager_2032761/apply",
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Graduate-Software-Engineer_2024624/apply",
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Hybrid-Cloud-Engineer_2026254/apply",
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Java-Software-Engineer_2020502/apply",
@@ -10529,12 +10563,12 @@
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Galway-Ireland/Sr-Software-Engineer---App-Development_2032156/apply",
         "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Limerick-Ireland/Sales-Operations-Analyst_2028081/apply"
       ],
-      "distinct_jobs_seen": 73,
-      "current_live_jobs": 4
+      "distinct_jobs_seen": 74,
+      "current_live_jobs": 5
     },
     "Fiserv": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Dublin-Ireland/AWS-Cloud---Dev-Ops-Engineer_R-10373246/apply",
@@ -10599,7 +10633,7 @@
     },
     "Zimmer Biomet": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://career8.successfactors.com/careers?company=zimmerin01&loginFlowRequired=true&career_os=job_listing&career_ns=job_application&career_job_req_id=11846&_s.crb=25fvCmbM9Lad2rza%252fxJs%252fNp1mhY1RYUVrVIMdAiM2RI%253d",
@@ -10612,15 +10646,16 @@
         "https://career8.successfactors.com/careers?company=zimmerin01&loginFlowRequired=true&career_os=job_listing&career_ns=job_application&career_job_req_id=14068&_s.crb=25fvCmbM9Lad2rza%252fxJs%252fNp1mhY1RYUVrVIMdAiM2RI%253d",
         "https://career8preview.sapsf.com/careers?company=zimmerin01T1&loginFlowRequired=true&career_os=job_listing&career_ns=job_application&career_job_req_id=11131&_s.crb=nGoH4dOb0BeEdNN3rzGAq1gCJF8f20uVGOB1f6JjzUo%3D",
         "https://career8preview.sapsf.com/careers?company=zimmerin01T1&loginFlowRequired=true&career_os=job_listing&career_ns=job_application&career_job_req_id=11846&_s.crb=nGoH4dOb0BeEdNN3rzGAq1gCJF8f20uVGOB1f6JjzUo%3D",
+        "https://career8preview.sapsf.com/careers?company=zimmerin01T1&loginFlowRequired=true&career_os=job_listing&career_ns=job_application&career_job_req_id=12168&_s.crb=nGoH4dOb0BeEdNN3rzGAq1gCJF8f20uVGOB1f6JjzUo%3D",
         "https://career8preview.sapsf.com/careers?company=zimmerin01T1&loginFlowRequired=true&career_os=job_listing&career_ns=job_application&career_job_req_id=12326&_s.crb=nGoH4dOb0BeEdNN3rzGAq1gCJF8f20uVGOB1f6JjzUo%3D",
         "https://career8preview.sapsf.com/careers?company=zimmerin01T1&loginFlowRequired=true&career_os=job_listing&career_ns=job_application&career_job_req_id=14068&_s.crb=nGoH4dOb0BeEdNN3rzGAq1gCJF8f20uVGOB1f6JjzUo%3D"
       ],
-      "distinct_jobs_seen": 12,
+      "distinct_jobs_seen": 13,
       "current_live_jobs": 3
     },
     "Danaher Corporation": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Cork-Ireland/Field-Service-Engineer---EU-West_R1321445/apply",
@@ -10657,7 +10692,7 @@
     },
     "Kerry Group": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://career5.successfactors.eu/careers?company=kerryluxemP&career_ns=job_application&career_job_req_id=63819&jobPipeline=PhenomCareerSite",
@@ -10714,7 +10749,7 @@
     },
     "DHL Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-09T05:33:00.709795+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.uki.dsc.dhl/jobs/vacancy/managing-director---ireland-44988-county-dublinunit-1-quantum-distribution-park-county-dublin/45009/description/action/apply?_channelid=30",
@@ -10741,14 +10776,15 @@
         "https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=393338&source=careers.dhl.com",
         "https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=393526&source=careers.dhl.com",
         "https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=395621&source=careers.dhl.com",
-        "https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=396086&source=careers.dhl.com"
+        "https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=396086&source=careers.dhl.com",
+        "https://dpdhlgroup.avature.net/jobs/ApplicationMethods?jobId=398281&source=careers.dhl.com"
       ],
-      "distinct_jobs_seen": 25,
-      "current_live_jobs": 0
+      "distinct_jobs_seen": 26,
+      "current_live_jobs": 2
     },
     "Kuehne+Nagel Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.kuehne-nagel.com/job/11436",
@@ -10773,7 +10809,7 @@
     },
     "Thermo Fisher Scientific": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Athlone-Ireland/Application-Administrator_R-01360443-1/apply",
@@ -10834,11 +10870,11 @@
         "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Ireland/Sr-Data-Reviewer---Cell-Lab_R-01379694/apply"
       ],
       "distinct_jobs_seen": 56,
-      "current_live_jobs": 6
+      "current_live_jobs": 7
     },
     "Oracle": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "335680",
@@ -10871,6 +10907,7 @@
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350532/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350539/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350550/",
+        "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351272/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351554/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352103/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352330/",
@@ -10878,6 +10915,7 @@
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352918/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352919/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353441/",
+        "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354957/",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/335680/?location=Ireland&locationId=300000000106938&locationLevel=country&mode=location",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/338288/?location=Ireland&locationId=300000000106938&locationLevel=country&mode=location",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/338313/?location=Ireland&locationId=300000000106938&locationLevel=country&mode=location",
@@ -10897,12 +10935,12 @@
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/345845/?location=Ireland&locationId=300000000106938&locationLevel=country&mode=location",
         "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/346073/?location=Ireland&locationId=300000000106938&locationLevel=country&mode=location"
       ],
-      "distinct_jobs_seen": 55,
-      "current_live_jobs": 16
+      "distinct_jobs_seen": 57,
+      "current_live_jobs": 18
     },
     "EXL": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/11285/",
@@ -10937,7 +10975,7 @@
     },
     "Dell Technologies": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/291663/",
@@ -11007,7 +11045,7 @@
     },
     "Grant Thornton Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GrantThorntonIrelandExperiencedHires/job/113805",
@@ -11161,7 +11199,7 @@
     },
     "Honeywell": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/149708/",
@@ -11199,7 +11237,7 @@
     },
     "Allianz Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.allianz.com/ie/en/job/101359/Internal-Audit-Manager-12-Month-Maternity-Contract",
@@ -11231,7 +11269,7 @@
     },
     "KPMG Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://kpmgireland.avature.net/experiencedhires/FolderDetail/Actuarial-Advisory-Associate-Director-Director/3242",
@@ -11356,7 +11394,7 @@
     },
     "Tata Consultancy Services (TCS)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=CXAZAZB&sid=YYAZD&jid=BAZBCXBWU&a=dwVoVYfJngc%253d",
@@ -11446,7 +11484,7 @@
     },
     "Vodafone Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://opportunities.vodafone.com/job/Dublin-Account-Director/1460326733/",
@@ -11551,7 +11589,7 @@
     },
     "Huawei Ireland": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://huaweiireland.teamtailor.com/jobs/4628889-2026-ai-research-intern-llms",
@@ -11593,7 +11631,7 @@
     },
     "Arup": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.arup.com/jobs/30219/other-jobs-matching/location-and-category",
@@ -11712,7 +11750,7 @@
     },
     "Public Jobs / Civil Service": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://gradireland.com/jobs/graduate-opportunities-2026-administrative-officer-specialist-246333",
@@ -12388,7 +12426,7 @@
     },
     "NTT DATA": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers-inc.nttdata.com/job/Columbus-Sales-Executive-III-OH-43085/1392912900/",
@@ -12508,7 +12546,7 @@
     },
     "SAP": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.sap.com/job/Dublin-24-Business-Processes-Principal-Consultant-D24WA02/1427118633/",
@@ -12705,7 +12743,7 @@
     },
     "Avolon": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://mytribe.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN239",
@@ -12743,7 +12781,7 @@
     },
     "University College Cork (UCC)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://research.ucc.ie",
@@ -12760,7 +12798,7 @@
     },
     "Dublin City University (DCU)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://research.dcu.ie/p/en",
@@ -12787,7 +12825,7 @@
     },
     "University of Galway": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "http://www.lero.ie/",
@@ -12815,7 +12853,7 @@
     },
     "Munster Technological University (MTU)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.mtu.ie/about-mtu/university-executive/",
@@ -12842,7 +12880,7 @@
     },
     "RCSI University of Medicine and Health Sciences": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.rcsi.com/dublin/research-and-innovation/research",
@@ -12853,7 +12891,7 @@
     },
     "Technological University Dublin (TU Dublin)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://researchprofiles.tudublin.ie/",
@@ -12874,7 +12912,7 @@
     },
     "Atlantic Technological University (ATU)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://pure.atu.ie/",
@@ -12895,7 +12933,7 @@
     },
     "Technological University of the Shannon (TUS)": {
       "first_working_seen": "2026-08-17T20:15:06.194555+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://tus.ie/engineering-and-technology/",
@@ -13004,7 +13042,7 @@
         "https://fil.wd3.myworkdayjobs.com/001/job/Dublin-Office/Technical-Data-Analyst_J70595"
       ],
       "distinct_jobs_seen": 24,
-      "current_live_jobs": 2
+      "current_live_jobs": 0
     },
     "Harvey Nash Ireland": {
       "first_working_seen": "2026-08-17T22:13:25.065760+00:00",
@@ -13040,7 +13078,7 @@
     },
     "Bloomberg": {
       "first_working_seen": "2026-08-17T22:13:25.065760+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://bloomberg.avature.net/careers/JobDetail/Bloomberg-On-Site-Support-Specialist/45032",
@@ -13153,7 +13191,7 @@
     },
     "Irish Rail (Iarnr\u00f3d \u00c9ireann)": {
       "first_working_seen": "2026-08-18T22:18:19.434578+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.irishrail.ie/en-ie/about-us/company-information/career-opportunities-at-iarnrod-eireann/cce-manager",
@@ -13291,7 +13329,7 @@
     },
     "IBM": {
       "first_working_seen": "2026-08-18T22:18:19.434578+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.ibm.com/en_US/careers/JobDetail/Research-Scientist-Quantum-Algorithms-for-Differential-Equations/118888",
@@ -13316,7 +13354,7 @@
     },
     "S&P Global": {
       "first_working_seen": "2026-08-18T22:18:19.434578+00:00",
-      "last_working_seen": "2026-12-20T22:49:01.767638+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "328128",
@@ -13327,11 +13365,11 @@
         "332022"
       ],
       "distinct_jobs_seen": 6,
-      "current_live_jobs": 0
+      "current_live_jobs": 1
     },
     "JPMorgan Chase": {
       "first_working_seen": "2026-08-18T22:18:19.434578+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "210727201",
@@ -13458,11 +13496,11 @@
         "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818036"
       ],
       "distinct_jobs_seen": 122,
-      "current_live_jobs": 13
+      "current_live_jobs": 12
     },
     "Irish Life": {
       "first_working_seen": "2026-08-18T22:18:19.434578+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://life-careers.com/irishlife/job/Dublin-Administrator-Customer-SupportOperations/1456452433/",
@@ -13471,6 +13509,9 @@
         "https://life-careers.com/irishlife/job/Dublin-Claims-Assessor-Income-Protection/1428432133/",
         "https://life-careers.com/irishlife/job/Dublin-Clinical-Nurse-Specialist/1456780933/",
         "https://life-careers.com/irishlife/job/Dublin-Customer-Assistance-Executive/1447533133/",
+        "https://life-careers.com/irishlife/job/Dublin-Data-Governance-Manager/1468199433/",
+        "https://life-careers.com/irishlife/job/Dublin-Enterprise-Architect-Cloud-Infrastructure-&-Security/1468204633/",
+        "https://life-careers.com/irishlife/job/Dublin-Enterprise-Architect-Data-&-AI/1468201933/",
         "https://life-careers.com/irishlife/job/Dublin-Facilities-Technical-Administrator-12-month-FTC/1458924133/",
         "https://life-careers.com/irishlife/job/Dublin-Group-Deputy-MLRO-Financial-Crime/1440457933/",
         "https://life-careers.com/irishlife/job/Dublin-HR-People-Partner-12-Month-Contract/1446702933/",
@@ -13506,6 +13547,10 @@
         "https://life-careers.com/irishlife/job/Dublin-Senior-Manager-Workplace-Experience/1467726633/",
         "https://life-careers.com/irishlife/job/Dublin-Senior-Technical-Services-Lead/1445319133/",
         "https://life-careers.com/irishlife/job/Dublin-Senior-Technical-Specialist-HR-Change-Irish-Life/1452986833/",
+        "https://life-careers.com/irishlife/job/Dublin-Service-Tower-Lead-Change-&-Delivery/1468208233/",
+        "https://life-careers.com/irishlife/job/Dublin-Service-Tower-Lead-Data-&-AI-Solutions/1468214933/",
+        "https://life-careers.com/irishlife/job/Dublin-Service-Tower-Lead-Engineering-&-Digital-Services/1468212633/",
+        "https://life-careers.com/irishlife/job/Dublin-Strategic-Technology-Business-Partner/1468196733/",
         "https://life-careers.com/irishlife/job/Dublin-Strategic-Technology-Partner-&-Vendor-Manager-%E2%80%8B/1462171233/",
         "https://life-careers.com/irishlife/job/Dublin-Trainee-Accountant-Programme-2027/1438449733/",
         "https://life-careers.com/irishlife/job/Dublin-Workplace-Experience-Specialist-12-months-FTC/1437939433/",
@@ -13513,12 +13558,12 @@
         "https://life-careers.com/irishlife/job/Dundalk-Financial-Adviser-Dundalk/1423376733/",
         "https://life-careers.com/irishlife/job/Nationwide-Experienced-Financial-Adviser-Mullingar/1289999201/"
       ],
-      "distinct_jobs_seen": 47,
-      "current_live_jobs": 3
+      "distinct_jobs_seen": 54,
+      "current_live_jobs": 10
     },
     "ESB": {
       "first_working_seen": "2026-08-18T22:18:19.434578+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.esb.ie/job/56-Upper-Mount-Street-Business-Coordinator-D/1375124957/",
@@ -13591,6 +13636,7 @@
         "https://careers.esb.ie/job/Dublin-GF&C-Treasury-&-Group-Trading-Risk-Manager-D/1369729657/",
         "https://careers.esb.ie/job/Dublin-GIS-Technician-D/1379343257/",
         "https://careers.esb.ie/job/Dublin-Group-Sourcing-Buyer-D/1373798057/",
+        "https://careers.esb.ie/job/Dublin-Group-Sourcing-Buyer-D/1379958857/",
         "https://careers.esb.ie/job/Dublin-Group-Strategy-Strategic-Initiatives-Lead-D/1380086057/",
         "https://careers.esb.ie/job/Dublin-HR-Business-Partner-D/1371827757/",
         "https://careers.esb.ie/job/Dublin-HR-Graduate-Development-Programme-2027-D/1372554157/",
@@ -13817,12 +13863,12 @@
         "https://careers.esb.ie/job/Wilton-Customer-Service-Advisor-Out-of-hours-team-C/1374364757/",
         "https://careers.esb.ie/job/Wilton-Meter-Reading-Data-Collection-Team-Member-C/1374479157/"
       ],
-      "distinct_jobs_seen": 295,
-      "current_live_jobs": 35
+      "distinct_jobs_seen": 296,
+      "current_live_jobs": 36
     },
     "BlackRock": {
       "first_working_seen": "2026-08-18T22:18:19.434578+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.blackrock.com/job/dublin/alternatives-fund-accounting-associate/45831/102954392368",
@@ -13880,7 +13926,7 @@
     },
     "Gong": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/gongio/jobs/4129098006",
@@ -13916,7 +13962,7 @@
     },
     "Verizon": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/5221-Martinelli-Way-Dublin-California/Retail-Sales-Associate_R-1095307",
@@ -14035,9 +14081,10 @@
     },
     "Proofpoint": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
+        "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Belfast-Northern-Ireland/Front-end-Site-Reliability-Engineer_R15124",
         "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Cork-Ireland/Accounting-Operations-Lead--International_R14794",
         "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Cork-Ireland/Community-Experience-Program-Manager_R14952",
         "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Cork-Ireland/Facilities-Manager--EMEA_R14711",
@@ -14056,12 +14103,12 @@
         "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Paris-France/Technical-Account-Manager_R14935",
         "https://proofpoint.wd5.myworkdayjobs.com/ProofpointCareers/job/Texas/Sr-Software-Engineer--Threat-Intelligence_R14660"
       ],
-      "distinct_jobs_seen": 17,
-      "current_live_jobs": 4
+      "distinct_jobs_seen": 18,
+      "current_live_jobs": 5
     },
     "Eli Lilly": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://lilly.wd115.myworkdayjobs.com/LLY/job/Egypt-Remote/Director-Medical-Affairs-IBU-Alliance-CMH_R-114725",
@@ -14134,7 +14181,7 @@
         "https://lilly.wd115.myworkdayjobs.com/LLY/job/US-Indianapolis-IN/Sr-Principal--Global-Quality-Systems-Business-Partner_R-112324"
       ],
       "distinct_jobs_seen": 68,
-      "current_live_jobs": 12
+      "current_live_jobs": 11
     },
     "Bristol Myers Squibb": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
@@ -14748,7 +14795,7 @@
     },
     "Davy": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://apply.workable.com/j/094C523A59",
@@ -14813,7 +14860,7 @@
     },
     "Dexcom": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.dexcom.com/careers/job/41432141",
@@ -14932,7 +14979,7 @@
     },
     "Eaton": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://eaton.eightfold.ai/careers/job/687236620927",
@@ -14965,14 +15012,15 @@
         "https://eaton.eightfold.ai/careers/job/687240220889",
         "https://eaton.eightfold.ai/careers/job/687240581684",
         "https://eaton.eightfold.ai/careers/job/687240581902",
-        "https://eaton.eightfold.ai/careers/job/687240859209"
+        "https://eaton.eightfold.ai/careers/job/687240859209",
+        "https://eaton.eightfold.ai/careers/job/687241031721"
       ],
-      "distinct_jobs_seen": 31,
-      "current_live_jobs": 12
+      "distinct_jobs_seen": 32,
+      "current_live_jobs": 13
     },
     "eBay": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/AI-ML-Agent-Engineer---Back-End-Focus_R0072633/apply",
@@ -14992,6 +15040,7 @@
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Indirect-Tax-Compliance-Acctg-Supervisor_R0077604-1/apply",
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Indirect-Tax-Manager---EMEA-VAT_R0073145/apply",
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Cloud-DB---Storage_R0077961/apply",
+        "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Intern-SWE--Hadoop-Platform_R0077963/apply",
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Lead-Support-Engineer---automation_R0074580/apply",
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Payroll-Specialist-EMEA--f-m-d-_R0076481/apply",
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Dublin/Policy-Compliance-Specialist_R0077232/apply",
@@ -15021,12 +15070,12 @@
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Remote-Ireland/Onboarding-Advisor---NL-Speaking_R0076974/apply",
         "https://ebay.wd5.myworkdayjobs.com/apply/job/Remote-Ireland/Polish-Speaking-Growth-Advisor_R0077738/apply"
       ],
-      "distinct_jobs_seen": 45,
-      "current_live_jobs": 11
+      "distinct_jobs_seen": 46,
+      "current_live_jobs": 12
     },
     "Hewlett Packard Enterprise (HPE)": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Dublin-Dublin-Ireland/Senior-AI-Architect---Enterprise-for-Advisory-and-Professional-Services_1203160-3/apply",
@@ -15064,7 +15113,7 @@
     },
     "Roche": {
       "first_working_seen": "2026-09-15T11:37:27.887618+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Dublin/Business-Services-Coordinator_202608-121454",
@@ -15089,7 +15138,7 @@
     },
     "Aer Lingus": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://aerlingus-career.talent-soft.com/job/job--analytics-manager_2086.aspx",
@@ -15113,6 +15162,7 @@
         "https://aerlingus-career.talent-soft.com/job/job-cyber-incident-response-analyst_2213.aspx",
         "https://aerlingus-career.talent-soft.com/job/job-disruption-recovery-manager-ccc_2140.aspx",
         "https://aerlingus-career.talent-soft.com/job/job-fare-products-principal_2088.aspx",
+        "https://aerlingus-career.talent-soft.com/job/job-fbp-investment-irc-procurement_2269.aspx",
         "https://aerlingus-career.talent-soft.com/job/job-finance-automation-master-data-lead_2072.aspx",
         "https://aerlingus-career.talent-soft.com/job/job-finance-data-products-lead_2073.aspx",
         "https://aerlingus-career.talent-soft.com/job/job-finance-digital-lead_2071.aspx",
@@ -15145,12 +15195,12 @@
         "https://aerlingus-career.talent-soft.com/job/job-seo-ai-visibility-lead_2118.aspx",
         "https://aerlingus-career.talent-soft.com/job/job-structures-engineer-night-shift_2259.aspx"
       ],
-      "distinct_jobs_seen": 52,
-      "current_live_jobs": 3
+      "distinct_jobs_seen": 53,
+      "current_live_jobs": 4
     },
     "Ornua": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.ornua.com/job/Avila-Operations-Finance-Business-Partner-5194/1362133057/",
@@ -15166,6 +15216,7 @@
         "https://careers.ornua.com/job/Dublin-Commercial-Operations-Executive-D02-H638/1375990357/",
         "https://careers.ornua.com/job/Dublin-Commodity-Risk-Manager-D02-H638/1371699857/",
         "https://careers.ornua.com/job/Dublin-Credit-and-Collections-Specialist-%28S2%29-D02-H638/1378590057/",
+        "https://careers.ornua.com/job/Dublin-Data-Analyst-D02-H638/1380722857/",
         "https://careers.ornua.com/job/Dublin-End-User-Computing-Lead-D02-H638/1361683457/",
         "https://careers.ornua.com/job/Dublin-Export-Documentation-Coordinator-D02-H638/1378568057/",
         "https://careers.ornua.com/job/Dublin-Finance-Business-Partner%2C-FP&amp;A-D02-H638/1369036857/",
@@ -15177,6 +15228,7 @@
         "https://careers.ornua.com/job/Dublin-Graduate-Trainee-D02-H638/1372056357/",
         "https://careers.ornua.com/job/Dublin-HR-Technology%2C-AI-&amp;-Transformation-Analyst-D02-H638/1372686257/",
         "https://careers.ornua.com/job/Dublin-Integration-Developer-D02-H638/1375091057/",
+        "https://careers.ornua.com/job/Dublin-Key-Account-Manager%28P3%29-D02-H638/1380721957/",
         "https://careers.ornua.com/job/Dublin-Local-Master-Data-Steward-D02-H638/1377200557/",
         "https://careers.ornua.com/job/Dublin-Procurement-Administrator-D02-H638/1372426457/",
         "https://careers.ornua.com/job/Dublin-R&amp;D-Project-Manager-%28with-fluent-German%29-D02-H638/1370953557/",
@@ -15190,12 +15242,12 @@
         "https://careers.ornua.com/job/Mitchelstown-General-Operative-P67-E020/1368015057/",
         "https://careers.ornua.com/job/Mitchelstown-Shift-Manager-P67-E020/1360185457/"
       ],
-      "distinct_jobs_seen": 36,
-      "current_live_jobs": 2
+      "distinct_jobs_seen": 38,
+      "current_live_jobs": 4
     },
     "Alter Domus": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.alterdomus.com/en/job/cork/2026-graduate-programme-fund-accounting-1/38735/45711691520",
@@ -15221,7 +15273,7 @@
     },
     "Applied Materials": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.appliedmaterials.com/job/dublin/electrical-engineer/95/99573671632",
@@ -15248,7 +15300,7 @@
     },
     "Astellas Pharma": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.astellas.com/job/Biotech-Associate/1420540800/",
@@ -15359,7 +15411,7 @@
     },
     "Baker Tilly Ireland": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.bakertilly.ie/vacancies/audit-assistant-manager-1",
@@ -15382,7 +15434,7 @@
     },
     "Bausch + Lomb": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.bauschlomb.com/job/IE-Dublin-Quality-Assurance-Specialist%2C-Responsible-Person-%28RP%29/1371434957/",
@@ -15407,7 +15459,7 @@
     },
     "Baxter International": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://baxter.wd1.myworkdayjobs.com/baxter/job/Dublin/Account-Manager--IV-Fluids---Infusion-Systems---Ireland_JR-212765",
@@ -15431,7 +15483,7 @@
     },
     "AtkinsR\u00e9alis": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.atkinsrealis.com/en/jobs/architectural-technician-r-163520",
@@ -15569,11 +15621,11 @@
         "https://api.occupop.com/shared/job/senior-it-operations-engineer-cebcf"
       ],
       "distinct_jobs_seen": 5,
-      "current_live_jobs": 1
+      "current_live_jobs": 0
     },
     "DCC plc": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.dcc.ie/certasenergy/job/Aylesbury-HGV-Class-2-Tanker-Driver-HP18-0XB/1444734333/",
@@ -15670,6 +15722,7 @@
         "https://careers.dcc.ie/flogasbritain/job/Leicester-I&amp;M-Fulfilment-Planner-LE7-1PF/1438396133/",
         "https://careers.dcc.ie/flogasbritain/job/Leicester-Internal-Communications-Executive-LE7-1PF/1444427733/",
         "https://careers.dcc.ie/flogasbritain/job/Leicester-Senior-HR-Coordinator-LE7-1PF/1457280233/",
+        "https://careers.dcc.ie/flogasbritain/job/Paisley-Class-2-Tanker-Driver-PA3-4AT/1468322233/",
         "https://careers.dcc.ie/flogasbritain/job/Presteigne-Class-2-Tanker-Driver-LD8-2HG/1441970333/",
         "https://careers.dcc.ie/flogasbritain/job/Rainham-Barrel-Driver-%284-on-4-off%29-RM13-8UH/1430801833/",
         "https://careers.dcc.ie/flogasbritain/job/Rainham-Class-1-Tanker-Driver-RM13-8UH/1429622033/",
@@ -15683,12 +15736,12 @@
         "https://careers.dcc.ie/job/Glasgow-Mechanical-Installation-Engineer-G62-7LW/1438128333/",
         "https://careers.dcc.ie/job/Glasgow-Senior-Service-Engineer-G62-7LW/1438139833/"
       ],
-      "distinct_jobs_seen": 106,
+      "distinct_jobs_seen": 107,
       "current_live_jobs": 1
     },
     "Eir": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.eir.care/jobs/detail/account-executive-business-development-manager-2131",
@@ -15821,11 +15874,11 @@
         "https://jobs.eir.care/jobs/detail/voice-and-contact-centre-services-team-lead-2139"
       ],
       "distinct_jobs_seen": 128,
-      "current_live_jobs": 29
+      "current_live_jobs": 30
     },
     "Gas Networks Ireland": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.gasnetworks.ie/about/careers/vacancies/business-architecture-manager",
@@ -15863,6 +15916,7 @@
         "https://www.gasnetworks.ie/node/3696",
         "https://www.gasnetworks.ie/node/3721",
         "https://www.gasnetworks.ie/node/3726",
+        "https://www.gasnetworks.ie/node/3731",
         "mailto:recruit@gasnetworks.ie?subject=Business Architecture Manager - Ref No. GNI164",
         "mailto:recruit@gasnetworks.ie?subject=C&amp;I Design Engineer \u2013 Renewable Gas - Ref No. GNI107",
         "mailto:recruit@gasnetworks.ie?subject=Communications Lead  - Ref No. GNI177",
@@ -15888,14 +15942,15 @@
         "mailto:recruit@gasnetworks.ie?subject=Senior Design Engineer Renewable Gas E, C&amp;I - Ref No. GNI183",
         "mailto:recruit@gasnetworks.ie?subject=Senior Process Engineer - Ref No. GNI106",
         "mailto:recruit@gasnetworks.ie?subject=Senior Quantity Surveyor - Ref No. GNI162",
+        "mailto:recruit@gasnetworks.ie?subject=Supply Chain Category Support Analyst - Ref No. GNI190",
         "mailto:recruit@gasnetworks.ie?subject=Wholesale Market Analyst - Ref No. GNI168"
       ],
-      "distinct_jobs_seen": 61,
-      "current_live_jobs": 11
+      "distinct_jobs_seen": 63,
+      "current_live_jobs": 13
     },
     "Glanbia / Tirl\u00e1n": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.tirlan.com/tirlan/job/Abbey-Quarter-Farm-Sustainability-Development-Advisor-KK-R95-DXR1/1378142355/",
@@ -15963,11 +16018,11 @@
         "https://careers.tirlan.com/tirlan/job/Wicklow-Branch-Assistant-Ashford-WW-A67-R791/1381120455/"
       ],
       "distinct_jobs_seen": 63,
-      "current_live_jobs": 15
+      "current_live_jobs": 13
     },
     "Palo Alto Networks": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.paloaltonetworks.com/en/job/dublin/major-account-manager-private-sector/47263/96306439328",
@@ -15983,7 +16038,7 @@
     },
     "Optum": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.unitedhealthgroup.com/job/dublin/actuarial-analyst/34088/103432678208",
@@ -16143,7 +16198,7 @@
     },
     "Willis Towers Watson (WTW)": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.wtwco.com/jobs/2027-retirement-actuarial-graduate-trainee-consultant-programme-dublin-dublin-county-dublin-ireland",
@@ -16172,7 +16227,7 @@
         "https://careers.wtwco.com/jobs/uk-pc-reserving-consultant-london-england-united-kingdom-dublin-county-dublin-ireland-eb7e839e-c954-4b9f-8c13-ccd35ab49fd1"
       ],
       "distinct_jobs_seen": 24,
-      "current_live_jobs": 6
+      "current_live_jobs": 5
     },
     "Advanced Micro Devices (AMD)": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
@@ -16187,7 +16242,7 @@
     },
     "SMBC Aviation Capital": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "35",
@@ -16204,7 +16259,7 @@
     },
     "Siemens": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.siemens.com/en_US/externaljobs/JobDetail/498931",
@@ -16240,7 +16295,7 @@
     },
     "McKinsey & Company": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.mckinsey.com/careers/search-jobs/jobs/associate-15178",
@@ -16321,7 +16376,7 @@
     },
     "IQVIA": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-20T22:49:01.767638+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Cork-City-Munster-Ireland/Key-Account-Manager_R1564300-1",
@@ -16399,11 +16454,11 @@
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Zagreb-Croatia/Director--Medical-Safety_R1558654"
       ],
       "distinct_jobs_seen": 73,
-      "current_live_jobs": 0
+      "current_live_jobs": 1
     },
     "Fenergo": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://apply.workable.com/j/085E42CA4B",
@@ -16435,7 +16490,7 @@
     },
     "OpenText": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.opentext.com/us/en/job/28667/Systems-Integration-Analyst-APJ-EMEA",
@@ -16646,7 +16701,7 @@
     },
     "Arcadis": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.arcadis.com/careers/job/563671531729128?domain=arcadis.com",
@@ -16826,7 +16881,7 @@
     },
     "HSBC Ireland": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://portal.careers.hsbc.com/careers/job/563774611418964",
@@ -16848,7 +16903,7 @@
     },
     "Uisce \u00c9ireann (Irish Water)": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/1027",
@@ -17107,8 +17162,12 @@
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/2982",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/2985",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/2992",
+        "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/2994",
+        "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/2996",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/3003",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/3006",
+        "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/3007",
+        "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/3008",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/3009",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/3011",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/3012",
@@ -17117,12 +17176,12 @@
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/682",
         "https://elyx.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/684"
       ],
-      "distinct_jobs_seen": 265,
-      "current_live_jobs": 70
+      "distinct_jobs_seen": 269,
+      "current_live_jobs": 74
     },
     "BNY": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/64543/",
@@ -17210,6 +17269,7 @@
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/81907/",
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82097/",
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82153/",
+        "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82304/",
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82312/",
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82415/",
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers/job/82435/",
@@ -17319,7 +17379,7 @@
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/82546/?location=Ireland&locationId=&locationLevel=country&mode=location",
         "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/82547/?location=Ireland&locationId=&locationLevel=country&mode=location"
       ],
-      "distinct_jobs_seen": 193,
+      "distinct_jobs_seen": 194,
       "current_live_jobs": 56
     },
     "HCLTech": {
@@ -17369,7 +17429,7 @@
     },
     "Broadcom": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-20T22:49:01.767638+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/IRL-Cork-Kavanagh-House/Staff-Security-Engineer_R026554",
@@ -17377,11 +17437,11 @@
         "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/Technical-Support-Engineer_R026021-1"
       ],
       "distinct_jobs_seen": 3,
-      "current_live_jobs": 0
+      "current_live_jobs": 2
     },
     "EirGrid": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBCXAZGTCX&a=C7WJZOemz8s%253d",
@@ -17389,6 +17449,7 @@
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBDUUAZ&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBEVDDEV&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBEVFWU&a=C7WJZOemz8s%253d",
+        "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBEVYAZGT&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBEVYBD&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBFDBGT&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZBFDWCX&a=C7WJZOemz8s%253d",
@@ -17499,6 +17560,7 @@
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZDAZY&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZDBAZ&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZDBB&a=C7WJZOemz8s%253d",
+        "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZDYCX&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZYDY&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZYEVF&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZYFEV&a=C7WJZOemz8s%253d",
@@ -17519,8 +17581,8 @@
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZYUY&a=C7WJZOemz8s%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTAZW&sid=BEVDEV&jid=BAZYAZYYGT&a=C7WJZOemz8s%253d"
       ],
-      "distinct_jobs_seen": 134,
-      "current_live_jobs": 45
+      "distinct_jobs_seen": 136,
+      "current_live_jobs": 48
     },
     "Forvis Mazars Ireland": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
@@ -17557,7 +17619,7 @@
     },
     "VHI Healthcare": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZBDUDD&a=FH1ckSP%252fGQE%253d",
@@ -17615,14 +17677,18 @@
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZCXWD&a=FH1ckSP%252fGQE%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZCXWEV&a=FH1ckSP%252fGQE%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZDAZCX&a=FH1ckSP%252fGQE%253d",
+        "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZDCXW&a=FH1ckSP%252fGQE%253d",
+        "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZDCXY&a=FH1ckSP%252fGQE%253d",
+        "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZDDGT&a=FH1ckSP%252fGQE%253d",
+        "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZDDU&a=FH1ckSP%252fGQE%253d",
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTGTU&sid=YYBF&jid=BAZYAZYWEV&a=FH1ckSP%252fGQE%253d"
       ],
-      "distinct_jobs_seen": 56,
-      "current_live_jobs": 8
+      "distinct_jobs_seen": 60,
+      "current_live_jobs": 11
     },
     "Three Ireland": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://three-ireland.csod.com/ux/ats/careersite/5/home/requisition/2577",
@@ -17708,11 +17774,11 @@
         "https://three-ireland.csod.com/ux/ats/careersite/5/home/requisition/2834"
       ],
       "distinct_jobs_seen": 81,
-      "current_live_jobs": 24
+      "current_live_jobs": 23
     },
     "Goldman Sachs": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://higher.gs.com/roles/152403",
@@ -17729,7 +17795,7 @@
     },
     "RSM Ireland": {
       "first_working_seen": "2026-09-15T15:48:54.744611+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.candidatemanager.net/cm/p/pJobDetails.aspx?mid=YGTFD&sid=YBFD&jid=BAZBUYAZAZ&a=rcxqpwoWEZc%253d"
@@ -17739,7 +17805,7 @@
     },
     "Monzo": {
       "first_working_seen": "2026-09-15T21:12:22.301544+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/monzo/jobs/7686358",
@@ -17764,7 +17830,7 @@
     },
     "Takeda": {
       "first_working_seen": "2026-09-15T21:40:33.099445+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.takeda.com/job/dublin/analytical-innovation-and-technology-lead/1113/103278365872",
@@ -17824,7 +17890,7 @@
     },
     "Workhuman": {
       "first_working_seen": "2026-09-15T21:40:33.099445+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/Workhuman/14aa7219-4bbc-49b3-8add-7368e797c751",
@@ -17861,7 +17927,7 @@
     },
     "Synopsys": {
       "first_working_seen": "2026-09-15T23:53:20.318567+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.synopsys.com/job/dublin/asic-design-verification-architect/44408/94524277376",
@@ -17893,7 +17959,7 @@
     },
     "Riot Games": {
       "first_working_seen": "2026-09-15T23:53:20.318567+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.riotgames.com/en/j/8121706",
@@ -17934,7 +18000,7 @@
     },
     "SolarWinds": {
       "first_working_seen": "2026-09-16T00:41:52.506508+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.solarwinds.com/job-detail/?gh_jid=4663140005",
@@ -17964,7 +18030,7 @@
     },
     "Qualcomm": {
       "first_working_seen": "2026-09-16T01:33:58.403062+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://qualcomm.eightfold.ai/careers/job/446714854322",
@@ -18107,14 +18173,15 @@
         "https://qualcomm.eightfold.ai/careers/job/446722610856",
         "https://qualcomm.eightfold.ai/careers/job/446722610979",
         "https://qualcomm.eightfold.ai/careers/job/446722612246",
-        "https://qualcomm.eightfold.ai/careers/job/446722697960"
+        "https://qualcomm.eightfold.ai/careers/job/446722697960",
+        "https://qualcomm.eightfold.ai/careers/job/446722755281"
       ],
-      "distinct_jobs_seen": 141,
-      "current_live_jobs": 82
+      "distinct_jobs_seen": 142,
+      "current_live_jobs": 81
     },
     "Fexco": {
       "first_working_seen": "2026-09-16T01:33:58.403062+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.fexco.com/vacancy/business-development-manager-enterprise-624782.html",
@@ -18144,7 +18211,7 @@
     },
     "Virgin Media Ireland": {
       "first_working_seen": "2026-09-16T10:51:50.715958+00:00",
-      "last_working_seen": "2026-12-19T01:51:15.389896+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://libertyglobal.wd3.myworkdayjobs.com/VMIE_Careers/job/Limerick/Customer-Value-Management-Representative_REQ_00038775-1",
@@ -18164,11 +18231,11 @@
         "https://libertyglobal.wd3.myworkdayjobs.com/job/Ballymount/Production-Assistant_REQ_00038750-1"
       ],
       "distinct_jobs_seen": 15,
-      "current_live_jobs": 0
+      "current_live_jobs": 2
     },
     "Alexion Pharmaceuticals": {
       "first_working_seen": "2026-09-16T13:00:57.532223+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://astrazeneca.eightfold.ai/careers/job/563877690202904",
@@ -18348,7 +18415,7 @@
     },
     "Perrigo": {
       "first_working_seen": "2026-09-16T16:18:25.767453+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.perrigo.com/job/Dublin-Quality-and-Compliance-Administrator-D02-TY74/1444649300/",
@@ -18362,7 +18429,7 @@
     },
     "NeoDyne": {
       "first_working_seen": "2026-09-16T16:18:25.767453+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://api.occupop.com/shared/job/2027-graduate-electrical-engineer-power-1d265",
@@ -18421,7 +18488,7 @@
     },
     "ESW": {
       "first_working_seen": "2026-09-16T18:21:03.984392+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/esw/jobs/8541068002",
@@ -18442,11 +18509,11 @@
         "https://job-boards.greenhouse.io/esw/jobs/8958326002"
       ],
       "distinct_jobs_seen": 16,
-      "current_live_jobs": 2
+      "current_live_jobs": 1
     },
     "Cubic\u00b3": {
       "first_working_seen": "2026-09-16T18:21:03.984392+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/cubic3/0178850f-215d-4e1c-88ec-1a0b2274ac3c",
@@ -18456,6 +18523,7 @@
         "https://jobs.ashbyhq.com/cubic3/7a19bb39-bbd3-4b80-949b-6d0de3954a34",
         "https://jobs.ashbyhq.com/cubic3/85cf29a6-1055-42f1-8717-259abc37e37c",
         "https://jobs.ashbyhq.com/cubic3/86d1be2f-6b1b-4864-bf9a-6c8f1e079b92",
+        "https://jobs.ashbyhq.com/cubic3/894f6740-5d96-47c6-b462-f12c3612ee9b",
         "https://jobs.ashbyhq.com/cubic3/89c73975-3f23-4062-98de-5f92d4840224",
         "https://jobs.ashbyhq.com/cubic3/ad7efc1d-ba6f-4cff-8e55-e71a23fa3435",
         "https://jobs.ashbyhq.com/cubic3/f1d7248a-0e62-4769-a372-a361dd9e084f",
@@ -18463,12 +18531,12 @@
         "https://jobs.ashbyhq.com/cubic3/fba30b22-eb1d-4f08-91df-2cd8a440a2dd",
         "https://jobs.ashbyhq.com/cubic3/fdd92d1b-9baa-4f58-9c94-bcf491e2e692"
       ],
-      "distinct_jobs_seen": 13,
-      "current_live_jobs": 7
+      "distinct_jobs_seen": 14,
+      "current_live_jobs": 8
     },
     "SumUp": {
       "first_working_seen": "2026-09-16T18:21:03.984392+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://sumup.com/careers/positions/8125775002?gh_jid=8125775002",
@@ -18503,7 +18571,7 @@
     },
     "FBD Insurance": {
       "first_working_seen": "2026-09-16T18:21:03.984392+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.fbdgroup.com/job/Bandon-Sales-Advisor-Bandon-Co_-P72-XC95/1355316557/",
@@ -18540,7 +18608,7 @@
     },
     "Fidelity Investments": {
       "first_working_seen": "2026-09-16T18:21:03.984392+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.fidelity.com/ie/jobs/2122021/principal-full-stack-engineer/",
@@ -18628,6 +18696,7 @@
         "https://jobs.fidelity.com/ie/jobs/2137982/director-ireland-communications/",
         "https://jobs.fidelity.com/ie/jobs/2138034/senior-incident-manager/",
         "https://jobs.fidelity.com/ie/jobs/2138072/senior-software-engineer/",
+        "https://jobs.fidelity.com/ie/jobs/2138138/senior-software-engineer/",
         "https://jobs.fidelity.com/ie/jobs/2138409/principal-software-engineer/",
         "https://jobs.fidelity.com/ie/jobs/2138515/senior-mobile-developer/",
         "https://jobs.fidelity.com/ie/jobs/2138653/digital-assets-trade-operations-analyst/",
@@ -18637,12 +18706,12 @@
         "https://jobs.fidelity.com/ie/jobs/2139390/data-engineer/",
         "https://jobs.fidelity.com/ie/jobs/2139666/principal-full-stack-engineer/"
       ],
-      "distinct_jobs_seen": 93,
+      "distinct_jobs_seen": 94,
       "current_live_jobs": 20
     },
     "Amgen": {
       "first_working_seen": "2026-09-16T18:21:03.984392+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.amgen.com/en/job/dublin/bioprocess-technician/87/103069886832",
@@ -18717,11 +18786,11 @@
         "https://careers.amgen.com/en/job/dun-laoghaire/warehouse-technician/87/104727069488"
       ],
       "distinct_jobs_seen": 70,
-      "current_live_jobs": 5
+      "current_live_jobs": 4
     },
     "Waystone": {
       "first_working_seen": "2026-09-16T18:21:03.984392+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://waystone.bamboohr.com/careers/1470",
@@ -18789,14 +18858,15 @@
         "https://waystone.bamboohr.com/careers/1799",
         "https://waystone.bamboohr.com/careers/1800",
         "https://waystone.bamboohr.com/careers/1802",
-        "https://waystone.bamboohr.com/careers/1803"
+        "https://waystone.bamboohr.com/careers/1803",
+        "https://waystone.bamboohr.com/careers/1804"
       ],
-      "distinct_jobs_seen": 66,
-      "current_live_jobs": 31
+      "distinct_jobs_seen": 67,
+      "current_live_jobs": 32
     },
     "Smartling": {
       "first_working_seen": "2026-09-16T18:46:50.138843+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://job-boards.greenhouse.io/smartling/jobs/7958749",
@@ -18875,7 +18945,7 @@
     },
     "Zurich Insurance": {
       "first_working_seen": "2026-09-16T22:19:04.498067+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://www.careers.zurich.com/job/Dublin-Actuarial-Analyst-IE-D/1380567957/",
@@ -18931,7 +19001,7 @@
     },
     "Lam Research": {
       "first_working_seen": "2026-09-16T22:19:04.498067+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://lamresearch.eightfold.ai/careers/job/1099553011981",
@@ -34275,11 +34345,11 @@
         "https://ie.linkedin.com/jobs/view/talent-senior-account-director-turkish-speaking-at-linkedin-4492011094?position=5&pageNum=0&refId=xk2%2FRJA0oV6ippekCsRfPQ%3D%3D&trackingId=zJwaPHvWvaHAtCSINgOfzQ%3D%3D"
       ],
       "distinct_jobs_seen": 15312,
-      "current_live_jobs": 23
+      "current_live_jobs": 0
     },
     "Nucleo": {
       "first_working_seen": "2026-09-17T20:16:30.964315+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://apply.workable.com/j/108463D28D",
@@ -34297,7 +34367,7 @@
     },
     "Trading 212": {
       "first_working_seen": "2026-09-18T13:19:55.362060+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://jobs.ashbyhq.com/trading212/1c6d6d6b-47f2-4bb1-b847-22b6dd82e129",
@@ -34398,7 +34468,7 @@
     },
     "Ekco": {
       "first_working_seen": "2026-09-24T15:14:06.848821+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://careers.ek.co/jobs/8115693-financial-analyst",
@@ -34473,7 +34543,7 @@
     },
     "AirNav Ireland": {
       "first_working_seen": "2026-10-02T12:20:30.583936+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "current_live_jobs": 1,
       "seen_job_keys": [
@@ -34487,7 +34557,7 @@
     },
     "Alkermes": {
       "first_working_seen": "2026-10-02T12:20:30.583936+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "current_live_jobs": 2,
       "seen_job_keys": [
@@ -34540,9 +34610,9 @@
     },
     "Rippling": {
       "first_working_seen": "2026-10-02T16:36:45.639685+00:00",
-      "last_working_seen": "2026-12-18T08:01:25.011329+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
-      "current_live_jobs": 0,
+      "current_live_jobs": 44,
       "seen_job_keys": [
         "https://ats.rippling.com/rippling/jobs/00be08c2-dc4a-4054-8d40-8aea2b24465e",
         "https://ats.rippling.com/rippling/jobs/0298a21d-a8ea-475f-91ac-537a43606964",
@@ -34686,9 +34756,9 @@
     },
     "TransferMate": {
       "first_working_seen": "2026-10-02T18:21:53.959275+00:00",
-      "last_working_seen": "2026-12-18T08:01:25.011329+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
-      "current_live_jobs": 0,
+      "current_live_jobs": 2,
       "seen_job_keys": [
         "https://clunetech-transfermate.teamtailor.com/jobs/8839238-account-executive",
         "https://clunetech-transfermate.teamtailor.com/jobs/8866421-account-exec-late-shift",
@@ -34953,7 +35023,7 @@
     },
     "Keelvar": {
       "first_working_seen": "2026-12-11T19:57:20.859240+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "Keelvar | Senior Software Engineer | Ireland",
@@ -34964,7 +35034,7 @@
     },
     "Figma": {
       "first_working_seen": "2026-12-14T22:47:29.251204+00:00",
-      "last_working_seen": "2026-12-21T07:58:52.988264+00:00",
+      "last_working_seen": "2026-12-21T17:43:32.163658+00:00",
       "ever_working": true,
       "seen_job_keys": [
         "https://boards.greenhouse.io/figma/jobs/6288373004?gh_jid=6288373004"
@@ -34974,7 +35044,7 @@
     }
   },
   "tracking_started": "2026-08-16",
-  "updated_at": "2026-12-21T07:58:52.988264+00:00",
+  "updated_at": "2026-12-21T17:43:32.163658+00:00",
   "proven_working_company_count": 291,
-  "historical_distinct_jobs_seen": 32299
+  "historical_distinct_jobs_seen": 32369
 }
