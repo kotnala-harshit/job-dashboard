@@ -165,7 +165,9 @@ MASTER_COMPANY_CSV = "ireland_job_radar_HARSHIT_MASTER.csv"
 UNIVERSITY_CAREER_PAGES = {
     'Trinity College Dublin': {'url': 'https://jobs.tcd.ie', 'location': 'Dublin, Ireland'},
     'University College Cork (UCC)': {'url': 'https://www.ucc.ie/en/hr/work-at-ucc/', 'location': 'Cork, Ireland'},
-    'University College Dublin (UCD)': {'url': 'https://www.ucd.ie/workatucd/jobs/', 'location': 'Dublin, Ireland'},
+    # UCD maintains two official entry points; the HR page is the durable
+    # fallback when the marketing careers page is blocked or redesigned.
+    'University College Dublin (UCD)': {'url': 'https://www.ucd.ie/workatucd/jobs/', 'urls': ['https://www.ucd.ie/hr/jobvacancies/'], 'location': 'Dublin, Ireland'},
     'Dublin City University (DCU)': {'url': 'https://www.dcu.ie/people/jobs', 'location': 'Dublin, Ireland'},
     'University of Galway': {'url': 'https://www.universityofgalway.ie/about-us/jobs/', 'location': 'Galway, Ireland'},
     'University of Limerick (UL)': {'url': 'https://www.ul.ie/hr/careers', 'location': 'Limerick, Ireland'},
@@ -17580,6 +17582,7 @@ def scrape_university_official(company: str):
     """Collect individual vacancies from an official Irish university job board."""
     info = UNIVERSITY_CAREER_PAGES.get(company) or {}
     source = info.get("url")
+    sources = [source] + [u for u in (info.get("urls") or []) if u and u != source]
     default_location = info.get("location") or "Ireland"
     if not source:
         return []
@@ -17604,16 +17607,31 @@ def scrape_university_official(company: str):
                 if not node: break
                 txt=re.sub(r"\s+"," ",node.get_text(" ",strip=True)).strip()
                 if txt and len(txt)<=2500: card=txt
-            if not role_words.search(title) and not (href_words.search(href) and re.search(r"(?:closing|close date|reference|ref\.?|salary|contract|full[- ]?time|part[- ]?time)",card,re.I)):
+            # University boards advertise much more than academic roles:
+            # professional services, student/temporary work, clinical posts,
+            # estates, library, catering and apprenticeships are all valid.
+            # Keep any clearly vacancy-shaped link, while retaining the role
+            # word fallback for custom boards whose hrefs are opaque.
+            if not role_words.search(title) and not href_words.search(href) and not re.search(r"\b(?:student|temporary|casual|apprentice|intern|clinical|library|estates|campus|lecturer|teaching|academic|professional services)\b", title, re.I):
                 continue
             if re.search(r"(?:privacy|cookie|policy|benefits|how to apply|candidate information|faq|contact)",title,re.I):
                 continue
             clean=href.split("#")[0]
             results[(title.lower(),clean.lower())]={"company":company,"ats":"university_direct","title":title[:300],"location":default_location,"url":clean,"updated_at":None,"description_text":card[:5000],"university_job":True}
     try:
-        req=urllib.request.Request(source,headers={"User-Agent":"Mozilla/5.0"})
-        with urllib.request.urlopen(req,timeout=35) as r:
-            consume(r.read().decode("utf-8",errors="ignore"),r.geturl())
+        loaded = False
+        for candidate in sources:
+            try:
+                req=urllib.request.Request(candidate,headers={"User-Agent":"Mozilla/5.0"})
+                with urllib.request.urlopen(req,timeout=35) as r:
+                    consume(r.read().decode("utf-8",errors="ignore"),r.geturl())
+                loaded = True
+                if results:
+                    break
+            except Exception:
+                continue
+        if not loaded:
+            raise RuntimeError("all official university vacancy sources failed")
         _mark_connector_health(company,True,"Official university vacancy source loaded",source)
     except Exception as exc:
         if HAS_PLAYWRIGHT:
